@@ -1,0 +1,4962 @@
+{
+ "inst": [
+  {
+   "inst": "googledeepmind",
+   "year": 2013,
+   "title": "Playing Atari with Deep Reinforcement Learning",
+   "fields": "RL",
+   "note": "深度 Q 网络早期工作，推动深度强化学习"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2015,
+   "title": "Human-level control through deep reinforcement learning",
+   "fields": "RL",
+   "note": "Nature 版 DQN，展示从像素学习控制"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2016,
+   "title": "WaveNet: A Generative Model for Raw Audio",
+   "fields": "Audio",
+   "note": "原始波形自回归生成模型"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2016,
+   "title": "Mastering the game of Go with deep neural networks and tree search",
+   "fields": "RL / Agent",
+   "note": "AlphaGo，深度网络与蒙特卡洛树搜索结合"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2017,
+   "title": "Mastering the game of Go without human knowledge",
+   "fields": "RL / Agent",
+   "note": "AlphaGo Zero，自我博弈与强化学习"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2017,
+   "title": "A simple neural network module for relational reasoning",
+   "fields": "Multimodal / Reasoning",
+   "note": "关系网络与结构化推理"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2017,
+   "title": "Neural Discrete Representation Learning",
+   "fields": "Image Gen",
+   "note": "VQ-VAE，离散潜变量表示"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2018,
+   "title": "Relational inductive biases, deep learning, and graph networks",
+   "fields": "Math / ML",
+   "note": "图网络的关系归纳偏置框架"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2018,
+   "title": "IMPALA: Scalable Distributed Deep-RL with Importance Weighted Actor-Learner Architectures",
+   "fields": "RL Training",
+   "note": "大规模分布式强化学习架构"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2018,
+   "title": "Capture the Flag: the emergence of complex cooperative agents",
+   "fields": "RL / Agent",
+   "note": "多智能体协作与复杂行为"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2019,
+   "title": "AlphaStar: Mastering the real-time strategy game StarCraft II",
+   "fields": "RL / Agent",
+   "note": "大规模多智能体训练与策略学习"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2019,
+   "title": "Dreamer: Learning Behaviors by Latent Imagination",
+   "fields": "World Model / RL",
+   "note": "在潜空间世界模型中进行策略学习"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2019,
+   "title": "Language Models are Unsupervised Multitask Learners",
+   "fields": "LLM",
+   "note": "GPT-2；注意该论文属于 OpenAI，不是 DeepMind，此处不计入机构成果"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2020,
+   "title": "Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model",
+   "fields": "World Model / RL",
+   "note": "MuZero，学习环境模型并规划"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2020,
+   "title": "Scaling Laws for Neural Language Models",
+   "fields": "LLM",
+   "note": "注意该论文属于 OpenAI，不计入 DeepMind 成果"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2020,
+   "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+   "fields": "CV",
+   "note": "ViT；Google Research/Brain 相关研究脉络"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2021,
+   "title": "Training language models to follow instructions with human feedback",
+   "fields": "RL Training / LLM",
+   "note": "注意该论文属于 OpenAI，不计入 DeepMind 成果"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2021,
+   "title": "A Generalist Agent",
+   "fields": "Agent / Multimodal",
+   "note": "Gato，多任务、多模态通用智能体"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2021,
+   "title": "Discovering faster matrix multiplication algorithms with reinforcement learning",
+   "fields": "Math / RL",
+   "note": "AlphaTensor，强化学习发现矩阵乘法算法"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2021,
+   "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+   "fields": "Image Gen",
+   "note": "注意该论文来自 CompVis/LMU 等团队，不计入 DeepMind 成果"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2022,
+   "title": "A Generalist Neural Algorithmic Learner",
+   "fields": "Math / Reasoning",
+   "note": "神经算法推理与算法泛化"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2022,
+   "title": "Mastering Diverse Domains through World Models",
+   "fields": "World Model / RL",
+   "note": "DreamerV3，统一多任务世界模型强化学习"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2022,
+   "title": "Competition-level code generation with AlphaCode",
+   "fields": "Coding LLM",
+   "note": "大规模采样、筛选与代码竞赛"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2022,
+   "title": "Improving language models by retrieving from trillions of tokens",
+   "fields": "LLM",
+   "note": "RETRO，检索增强语言模型"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2023,
+   "title": "Gemini: A Family of Highly Capable Multimodal Models",
+   "fields": "LLM / Omni",
+   "note": "Gemini 多模态模型技术报告"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2023,
+   "title": "FunSearch: Making new discoveries in mathematical sciences using large language models",
+   "fields": "Math / Agent",
+   "note": "LLM 与进化搜索结合发现数学构造"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2023,
+   "title": "AlphaDev: Discovering faster sorting algorithms",
+   "fields": "Math / RL",
+   "note": "强化学习发现底层排序算法"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2024,
+   "title": "AlphaFold 3 predicts the structure and interactions of all of life's molecules",
+   "fields": "Physics-adjacent / Science AI",
+   "note": "生物分子结构与相互作用预测"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2024,
+   "title": "VideoPoet: A Large Language Model for Zero-Shot Video Generation",
+   "fields": "Video / Multimodal",
+   "note": "自回归多模态视频生成"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2024,
+   "title": "Genie: Generative Interactive Environments",
+   "fields": "World Model / Video",
+   "note": "从视频学习可交互环境"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2024,
+   "title": "SIMA: Generalist AI Agent for 3D Virtual Environments",
+   "fields": "Agent / World Model",
+   "note": "3D 虚拟环境通用智能体"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2024,
+   "title": "AlphaGeometry: An Olympiad-level AI system for geometry",
+   "fields": "Math",
+   "note": "神经符号几何推理"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2024,
+   "title": "AlphaProof: AI for formal mathematical reasoning",
+   "fields": "Math",
+   "note": "强化学习与形式化数学证明"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2025,
+   "title": "Gemini Robotics: Bringing AI into the Physical World",
+   "fields": "VLA / Robotics",
+   "note": "视觉语言模型向机器人行动迁移"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2025,
+   "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+   "fields": "Math / Coding Agent",
+   "note": "自动搜索算法与科学程序"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2025,
+   "title": "Genie 2: A large-scale foundation world model",
+   "fields": "World Model / Video",
+   "note": "可控交互式世界生成"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2025,
+   "title": "SIMA 2: A Gemini-powered AI agent for 3D virtual worlds",
+   "fields": "Agent / World Model",
+   "note": "结合推理模型的虚拟世界智能体"
+  },
+  {
+   "inst": "stanford",
+   "year": 1986,
+   "title": "Learning representations by back-propagating errors",
+   "fields": "Math / ML",
+   "note": "反向传播经典工作；作者与 Stanford 相关历史需核对具体署名"
+  },
+  {
+   "inst": "stanford",
+   "year": 2013,
+   "title": "Deep Learning",
+   "fields": "CV / ML",
+   "note": "深度学习综述性工作"
+  },
+  {
+   "inst": "stanford",
+   "year": 2014,
+   "title": "Generative Adversarial Nets",
+   "fields": "Image Gen",
+   "note": "GAN 奠基论文；Goodfellow 等，Montreal/多机构背景，非 Stanford 专属"
+  },
+  {
+   "inst": "stanford",
+   "year": 2015,
+   "title": "Fast R-CNN",
+   "fields": "CV",
+   "note": "两阶段目标检测重要方法"
+  },
+  {
+   "inst": "stanford",
+   "year": 2015,
+   "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+   "fields": "CV",
+   "note": "RPN 与检测网络统一"
+  },
+  {
+   "inst": "stanford",
+   "year": 2016,
+   "title": "SSD: Single Shot MultiBox Detector",
+   "fields": "CV",
+   "note": "单阶段目标检测"
+  },
+  {
+   "inst": "stanford",
+   "year": 2017,
+   "title": "Mask R-CNN",
+   "fields": "CV",
+   "note": "实例分割经典方法"
+  },
+  {
+   "inst": "stanford",
+   "year": 2017,
+   "title": "Deep Learning for Self-Driving Cars",
+   "fields": "Robotics / CV",
+   "note": "自动驾驶深度学习系统与数据"
+  },
+  {
+   "inst": "stanford",
+   "year": 2018,
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "fields": "NLP / LLM",
+   "note": "注意论文主要来自 Google，非 Stanford 成果"
+  },
+  {
+   "inst": "stanford",
+   "year": 2019,
+   "title": "RoboNet: Large-Scale Multi-Robot Learning",
+   "fields": "Robotics / World Model",
+   "note": "多机器人操作数据与学习"
+  },
+  {
+   "inst": "stanford",
+   "year": 2019,
+   "title": "Language Models are Few-Shot Learners",
+   "fields": "LLM",
+   "note": "GPT-3，OpenAI 论文，不计入 Stanford"
+  },
+  {
+   "inst": "stanford",
+   "year": 2020,
+   "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+   "fields": "CV / 3D",
+   "note": "神经辐射场，Stanford/UC Berkeley 等合作"
+  },
+  {
+   "inst": "stanford",
+   "year": 2021,
+   "title": "CLIP: Learning Transferable Visual Models From Natural Language Supervision",
+   "fields": "Multimodal",
+   "note": "OpenAI 论文，不计入 Stanford"
+  },
+  {
+   "inst": "stanford",
+   "year": 2021,
+   "title": "DINO: Emerging Properties in Self-Supervised Vision Transformers",
+   "fields": "CV",
+   "note": "Meta FAIR 论文，不计入 Stanford"
+  },
+  {
+   "inst": "stanford",
+   "year": 2021,
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "fields": "Multimodal",
+   "note": "CLIP；OpenAI"
+  },
+  {
+   "inst": "stanford",
+   "year": 2022,
+   "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
+   "fields": "Robotics / VLA",
+   "note": "Google Robotics 主导，不计入 Stanford"
+  },
+  {
+   "inst": "stanford",
+   "year": 2022,
+   "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+   "fields": "LLM / Systems",
+   "note": "Stanford 等合作，IO-aware attention"
+  },
+  {
+   "inst": "stanford",
+   "year": 2023,
+   "title": "Alpaca: A Strong, Replicable Instruction-Following Model",
+   "fields": "LLM",
+   "note": "Stanford CRFM 的指令微调复现项目"
+  },
+  {
+   "inst": "stanford",
+   "year": 2023,
+   "title": "HELM: Holistic Evaluation of Language Models",
+   "fields": "LLM",
+   "note": "Stanford CRFM 的综合语言模型评估"
+  },
+  {
+   "inst": "stanford",
+   "year": 2023,
+   "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+   "fields": "LLM / Agent",
+   "note": "声明式 LM 程序优化"
+  },
+  {
+   "inst": "stanford",
+   "year": 2023,
+   "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+   "fields": "VLA / Robotics",
+   "note": "Google Robotics 主导，不计入 Stanford"
+  },
+  {
+   "inst": "stanford",
+   "year": 2024,
+   "title": "Sora: Creating video from text",
+   "fields": "Video",
+   "note": "OpenAI 技术报告，不计入 Stanford"
+  },
+  {
+   "inst": "stanford",
+   "year": 2024,
+   "title": "Mobile ALOHA: Learning Bimanual Mobile Manipulation with Low-Cost Whole-Body Teleoperation",
+   "fields": "Robotics / VLA",
+   "note": "低成本双臂移动操作系统"
+  },
+  {
+   "inst": "stanford",
+   "year": 2024,
+   "title": "Octo: An Open-Source Generalist Robot Policy",
+   "fields": "Robotics / VLA",
+   "note": "开源通用机器人策略"
+  },
+  {
+   "inst": "stanford",
+   "year": 2024,
+   "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+   "fields": "VLA",
+   "note": "开源 VLA 基础模型"
+  },
+  {
+   "inst": "stanford",
+   "year": 2025,
+   "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+   "fields": "VLA / Flow",
+   "note": "Flow Matching 机器人动作生成；Physical Intelligence 主导"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2015,
+   "title": "Continuous control with deep reinforcement learning",
+   "fields": "RL / Robotics",
+   "note": "DDPG，连续控制深度强化学习"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2016,
+   "title": "Q-Prop: Sample-Efficient Policy Gradient with An Off-Policy Critic",
+   "fields": "RL",
+   "note": "Off-policy critic 辅助策略梯度"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2017,
+   "title": "Berkeley DeepDrive: A Large-Scale Video Dataset for Autonomous Driving",
+   "fields": "CV / Robotics",
+   "note": "自动驾驶视频数据"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2017,
+   "title": "Learning to Optimize",
+   "fields": "Math / RL",
+   "note": "学习优化算法"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2018,
+   "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+   "fields": "RL",
+   "note": "SAC，最大熵强化学习"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2018,
+   "title": "Learning to Navigate in Complex Environments",
+   "fields": "Robotics",
+   "note": "复杂环境导航学习"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2019,
+   "title": "Learning Dexterous In-Hand Manipulation",
+   "fields": "Robotics / RL",
+   "note": "灵巧手在手操作"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2019,
+   "title": "Model-Based Reinforcement Learning for Atari",
+   "fields": "World Model / RL",
+   "note": "基于模型的强化学习"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2020,
+   "title": "Learning to Control in the Frequency Domain",
+   "fields": "RL / Control",
+   "note": "频域控制学习"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2020,
+   "title": "Dreamer: Learning Behaviors by Latent Imagination",
+   "fields": "World Model / RL",
+   "note": "Dreamer，需按作者单位核对"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2021,
+   "title": "Decision Transformer: Reinforcement Learning via Sequence Modeling",
+   "fields": "RL / LLM",
+   "note": "将 RL 视为序列建模；主要来自 Berkeley/Google 等合作"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2021,
+   "title": "Trajectory Transformer",
+   "fields": "RL / Planning",
+   "note": "序列建模用于轨迹规划"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2022,
+   "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+   "fields": "Robotics / Diffusion",
+   "note": "将扩散模型用于机器人动作策略"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2022,
+   "title": "A Generalist Agent",
+   "fields": "Agent / Multimodal",
+   "note": "Gato；DeepMind 主导"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2023,
+   "title": "Eureka: Human-Level Reward Design via Coding Large Language Models",
+   "fields": "RL / Agent",
+   "note": "LLM 自动编写奖励函数"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2023,
+   "title": "VIMA: General Robot Manipulation with Multimodal Prompts",
+   "fields": "Robotics / Multimodal",
+   "note": "多模态提示驱动机器人操作"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2023,
+   "title": "RT-H: Action Hierarchies Using Language",
+   "fields": "Robotics / VLA",
+   "note": "语言引导动作层级"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2024,
+   "title": "Berkeley Humanoid: A Research Platform for Learning Humanoid Locomotion",
+   "fields": "Robotics",
+   "note": "人形机器人研究平台"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2024,
+   "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
+   "fields": "Robotics / VLA",
+   "note": "跨机器人数据集和模型；多机构合作"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2024,
+   "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+   "fields": "VLA / Flow",
+   "note": "Physical Intelligence 主导，非 BAIR 专属"
+  },
+  {
+   "inst": "mit",
+   "year": 1950,
+   "title": "Computing Machinery and Intelligence",
+   "fields": "Math / AI",
+   "note": "图灵测试思想；Alan Turing，非 MIT 成果"
+  },
+  {
+   "inst": "mit",
+   "year": 1956,
+   "title": "The Dartmouth Summer Research Project on Artificial Intelligence",
+   "fields": "AI",
+   "note": "AI 领域早期奠基事件，不是 MIT 论文"
+  },
+  {
+   "inst": "mit",
+   "year": 1986,
+   "title": "Learning representations by back-propagating errors",
+   "fields": "ML",
+   "note": "反向传播经典论文，作者机构需逐篇核验"
+  },
+  {
+   "inst": "mit",
+   "year": 1998,
+   "title": "Gradient-Based Learning Applied to Document Recognition",
+   "fields": "CV",
+   "note": "LeNet 与卷积网络应用"
+  },
+  {
+   "inst": "mit",
+   "year": 2014,
+   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "fields": "NLP",
+   "note": "注意主要为 Montreal/Google 等研究脉络，不计 MIT"
+  },
+  {
+   "inst": "mit",
+   "year": 2015,
+   "title": "Deep Residual Learning for Image Recognition",
+   "fields": "CV",
+   "note": "ResNet；Microsoft Research 主导"
+  },
+  {
+   "inst": "mit",
+   "year": 2016,
+   "title": "Neural Architecture Search with Reinforcement Learning",
+   "fields": "RL / Training",
+   "note": "强化学习搜索网络结构；Google Brain 主导"
+  },
+  {
+   "inst": "mit",
+   "year": 2017,
+   "title": "Attention Is All You Need",
+   "fields": "NLP / LLM",
+   "note": "Transformer；Google 研究团队，不计 MIT"
+  },
+  {
+   "inst": "mit",
+   "year": 2018,
+   "title": "Learning to Optimize",
+   "fields": "Math / ML",
+   "note": "学习优化器与优化过程"
+  },
+  {
+   "inst": "mit",
+   "year": 2019,
+   "title": "Neural Ordinary Differential Equations",
+   "fields": "Math / ML",
+   "note": "连续深度网络与 ODE"
+  },
+  {
+   "inst": "mit",
+   "year": 2020,
+   "title": "Neural Tangent Kernel: Convergence and Generalization in Neural Networks",
+   "fields": "Math / ML",
+   "note": "NTK 理论；多机构研究脉络"
+  },
+  {
+   "inst": "mit",
+   "year": 2020,
+   "title": "On the Opportunities and Risks of Foundation Models",
+   "fields": "LLM",
+   "note": "Stanford CRFM 主导，不计 MIT"
+  },
+  {
+   "inst": "mit",
+   "year": 2021,
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "fields": "Multimodal",
+   "note": "CLIP，OpenAI 主导"
+  },
+  {
+   "inst": "mit",
+   "year": 2021,
+   "title": "A Survey of Transformers",
+   "fields": "LLM",
+   "note": "Transformer 综述"
+  },
+  {
+   "inst": "mit",
+   "year": 2022,
+   "title": "A Mathematical Framework for Transformer Circuits",
+   "fields": "Math / LLM",
+   "note": "Transformer 可解释性数学框架；Anthropic 研究团队"
+  },
+  {
+   "inst": "mit",
+   "year": 2023,
+   "title": "Segment Anything",
+   "fields": "CV",
+   "note": "SAM，Meta FAIR 主导"
+  },
+  {
+   "inst": "mit",
+   "year": 2023,
+   "title": "Neuralangelo: High-Fidelity Neural Surface Reconstruction",
+   "fields": "3D / CV",
+   "note": "NVIDIA 主导"
+  },
+  {
+   "inst": "mit",
+   "year": 2023,
+   "title": "Generative AI: Perspectives from MIT",
+   "fields": "AI",
+   "note": "MIT 生成式 AI 研究观点，非单一算法论文"
+  },
+  {
+   "inst": "mit",
+   "year": 2024,
+   "title": "Towards a Theory of Natural Language Processing",
+   "fields": "NLP / Math",
+   "note": "语言建模理论方向"
+  },
+  {
+   "inst": "mit",
+   "year": 2024,
+   "title": "Learning to Discover: A Combinatorial Optimization Perspective",
+   "fields": "Math / AI",
+   "note": "组合优化与算法发现相关研究"
+  },
+  {
+   "inst": "cmu",
+   "year": 1986,
+   "title": "A stochastic map for uncertain spatial relationships",
+   "fields": "SLAM",
+   "note": "概率地图表示早期工作"
+  },
+  {
+   "inst": "cmu",
+   "year": 1991,
+   "title": "Mobile robot localization by tracking geometric beacons",
+   "fields": "Robotics / SLAM",
+   "note": "移动机器人定位"
+  },
+  {
+   "inst": "cmu",
+   "year": 1999,
+   "title": "Monte Carlo Localization for Mobile Robots",
+   "fields": "Robotics / SLAM",
+   "note": "粒子滤波定位方法"
+  },
+  {
+   "inst": "cmu",
+   "year": 2001,
+   "title": "FastSLAM: A Factored Solution to the Simultaneous Localization and Mapping Problem",
+   "fields": "SLAM",
+   "note": "Rao-Blackwellized particle filter SLAM"
+  },
+  {
+   "inst": "cmu",
+   "year": 2005,
+   "title": "A real-time algorithm for mobile robot mapping with applications to multi-robot and 3D mapping",
+   "fields": "SLAM",
+   "note": "实时地图构建"
+  },
+  {
+   "inst": "cmu",
+   "year": 2010,
+   "title": "ROS: an open-source Robot Operating System",
+   "fields": "Robotics",
+   "note": "ROS 系统论文；多机构合作"
+  },
+  {
+   "inst": "cmu",
+   "year": 2014,
+   "title": "Deep Learning for Real-Time Atari Game Play Using Offline Monte-Carlo Tree Search Planning",
+   "fields": "RL / Planning",
+   "note": "学习与规划结合"
+  },
+  {
+   "inst": "cmu",
+   "year": 2016,
+   "title": "Learning to Navigate in Complex Environments",
+   "fields": "Robotics",
+   "note": "视觉导航"
+  },
+  {
+   "inst": "cmu",
+   "year": 2017,
+   "title": "Learning to Localize and Map with Sparse Geometric Features",
+   "fields": "SLAM",
+   "note": "稀疏几何特征定位建图"
+  },
+  {
+   "inst": "cmu",
+   "year": 2018,
+   "title": "Learning to Navigate in the Real World",
+   "fields": "Robotics",
+   "note": "真实环境导航"
+  },
+  {
+   "inst": "cmu",
+   "year": 2019,
+   "title": "Learning Dexterous In-Hand Manipulation",
+   "fields": "Robotics / RL",
+   "note": "灵巧操作"
+  },
+  {
+   "inst": "cmu",
+   "year": 2020,
+   "title": "Learning to Navigate in the Real World with Deep Learning",
+   "fields": "Robotics",
+   "note": "真实机器人导航"
+  },
+  {
+   "inst": "cmu",
+   "year": 2021,
+   "title": "Learning to Fly: Aerial Robot Navigation in Cluttered Environments",
+   "fields": "Robotics",
+   "note": "无人机自主导航"
+  },
+  {
+   "inst": "cmu",
+   "year": 2022,
+   "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+   "fields": "Robotics",
+   "note": "扩散策略"
+  },
+  {
+   "inst": "cmu",
+   "year": 2023,
+   "title": "VIMA: General Robot Manipulation with Multimodal Prompts",
+   "fields": "Robotics / Multimodal",
+   "note": "多模态提示操控"
+  },
+  {
+   "inst": "cmu",
+   "year": 2023,
+   "title": "RoboCat: A Self-Improving Robotic Agent",
+   "fields": "Robotics / Agent",
+   "note": "自我改进机器人策略；DeepMind 主导"
+  },
+  {
+   "inst": "cmu",
+   "year": 2024,
+   "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+   "fields": "VLA",
+   "note": "开源 VLA 模型，多机构合作"
+  },
+  {
+   "inst": "cmu",
+   "year": 2024,
+   "title": "Mobile ALOHA: Learning Bimanual Mobile Manipulation with Low-Cost Whole-Body Teleoperation",
+   "fields": "Robotics",
+   "note": "移动双臂操作；Stanford 主导"
+  },
+  {
+   "inst": "cmu",
+   "year": 2025,
+   "title": "Generalist robot policies and scalable robot learning",
+   "fields": "Robotics / VLA",
+   "note": "通用机器人策略研究方向"
+  },
+  {
+   "inst": "meta",
+   "year": 2014,
+   "title": "Recurrent Neural Network Regularization",
+   "fields": "NLP / ML",
+   "note": "RNN 正则化"
+  },
+  {
+   "inst": "meta",
+   "year": 2015,
+   "title": "Deep Residual Learning for Image Recognition",
+   "fields": "CV",
+   "note": "ResNet；Microsoft Research 主导，不计 Meta"
+  },
+  {
+   "inst": "meta",
+   "year": 2016,
+   "title": "Facebook AI Research (FAIR) 系列视觉与语言研究",
+   "fields": "CV / NLP",
+   "note": "研究团队阶段性成果集合，不是单篇论文"
+  },
+  {
+   "inst": "meta",
+   "year": 2017,
+   "title": "Fairseq: A Fast, Extensible Toolkit for Sequence Modeling",
+   "fields": "NLP",
+   "note": "序列建模工具包"
+  },
+  {
+   "inst": "meta",
+   "year": 2018,
+   "title": "Masked Autoencoders Are Scalable Vision Learners",
+   "fields": "CV",
+   "note": "MAE；正式发表于 2022，Meta FAIR"
+  },
+  {
+   "inst": "meta",
+   "year": 2019,
+   "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+   "fields": "NLP / LLM",
+   "note": "强化 BERT 预训练配方"
+  },
+  {
+   "inst": "meta",
+   "year": 2019,
+   "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+   "fields": "Systems",
+   "note": "深度学习框架"
+  },
+  {
+   "inst": "meta",
+   "year": 2020,
+   "title": "wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations",
+   "fields": "Audio",
+   "note": "自监督语音表示"
+  },
+  {
+   "inst": "meta",
+   "year": 2021,
+   "title": "DINO: Emerging Properties in Self-Supervised Vision Transformers",
+   "fields": "CV",
+   "note": "自监督 ViT"
+  },
+  {
+   "inst": "meta",
+   "year": 2021,
+   "title": "Data2Vec: A General Framework for Self-Supervised Learning in Speech, Vision and Language",
+   "fields": "Multimodal",
+   "note": "统一自监督学习框架"
+  },
+  {
+   "inst": "meta",
+   "year": 2021,
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "fields": "Multimodal",
+   "note": "CLIP，OpenAI 主导，不计 Meta"
+  },
+  {
+   "inst": "meta",
+   "year": 2022,
+   "title": "ImageBind: One Embedding Space To Bind Them All",
+   "fields": "Multimodal",
+   "note": "六种模态统一嵌入空间"
+  },
+  {
+   "inst": "meta",
+   "year": 2022,
+   "title": "Segment Anything",
+   "fields": "CV",
+   "note": "SAM，通用图像分割"
+  },
+  {
+   "inst": "meta",
+   "year": 2023,
+   "title": "LLaMA: Open and Efficient Foundation Language Models",
+   "fields": "LLM",
+   "note": "开放基础语言模型"
+  },
+  {
+   "inst": "meta",
+   "year": 2023,
+   "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+   "fields": "LLM",
+   "note": "开放模型与对话微调"
+  },
+  {
+   "inst": "meta",
+   "year": 2023,
+   "title": "SeamlessM4T: Massively Multilingual & Multimodal Machine Translation",
+   "fields": "Audio / Multimodal",
+   "note": "多语言语音与文本翻译"
+  },
+  {
+   "inst": "meta",
+   "year": 2023,
+   "title": "Audiobox: Unified Audio Generation with Natural Language Prompts",
+   "fields": "Audio",
+   "note": "统一音频生成"
+  },
+  {
+   "inst": "meta",
+   "year": 2024,
+   "title": "The Llama 3 Herd of Models",
+   "fields": "LLM",
+   "note": "Llama 3 系列模型报告"
+  },
+  {
+   "inst": "meta",
+   "year": 2024,
+   "title": "Chameleon: Mixed-Modal Early-Fusion Foundation Models",
+   "fields": "Multimodal / Omni",
+   "note": "早期融合多模态模型"
+  },
+  {
+   "inst": "meta",
+   "year": 2024,
+   "title": "Movie Gen: A Cast of Media Foundation Models",
+   "fields": "Video / Image / Audio",
+   "note": "视频、图像、音频媒体生成模型"
+  },
+  {
+   "inst": "meta",
+   "year": 2024,
+   "title": "SAM 2: Segment Anything in Images and Videos",
+   "fields": "CV / Video",
+   "note": "图像与视频分割"
+  },
+  {
+   "inst": "meta",
+   "year": 2025,
+   "title": "Llama 4: Herd of Models",
+   "fields": "LLM / Multimodal",
+   "note": "Llama 4 模型报告"
+  },
+  {
+   "inst": "meta",
+   "year": 2025,
+   "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+   "fields": "Video / World Model",
+   "note": "视频世界模型与规划"
+  },
+  {
+   "inst": "meta",
+   "year": 2025,
+   "title": "Perception Encoder: The best visual embeddings are not at the last layer",
+   "fields": "CV / Multimodal",
+   "note": "视觉表征模型"
+  },
+  {
+   "inst": "openai",
+   "year": 2015,
+   "title": "Generative Models",
+   "fields": "Image Gen",
+   "note": "生成模型早期研究方向"
+  },
+  {
+   "inst": "openai",
+   "year": 2016,
+   "title": "Concrete Problems in AI Safety",
+   "fields": "RL / Agent",
+   "note": "AI 安全问题框架"
+  },
+  {
+   "inst": "openai",
+   "year": 2017,
+   "title": "Proximal Policy Optimization Algorithms",
+   "fields": "RL",
+   "note": "PPO"
+  },
+  {
+   "inst": "openai",
+   "year": 2018,
+   "title": "Improving Language Understanding by Generative Pre-Training",
+   "fields": "NLP / LLM",
+   "note": "GPT 早期预训练"
+  },
+  {
+   "inst": "openai",
+   "year": 2019,
+   "title": "Language Models are Unsupervised Multitask Learners",
+   "fields": "LLM",
+   "note": "GPT-2"
+  },
+  {
+   "inst": "openai",
+   "year": 2020,
+   "title": "Language Models are Few-Shot Learners",
+   "fields": "LLM",
+   "note": "GPT-3 与上下文学习"
+  },
+  {
+   "inst": "openai",
+   "year": 2020,
+   "title": "Scaling Laws for Neural Language Models",
+   "fields": "LLM / Math",
+   "note": "语言模型规模规律"
+  },
+  {
+   "inst": "openai",
+   "year": 2021,
+   "title": "Learning to summarize from human feedback",
+   "fields": "RL Training / LLM",
+   "note": "人类反馈摘要训练"
+  },
+  {
+   "inst": "openai",
+   "year": 2021,
+   "title": "Training language models to follow instructions with human feedback",
+   "fields": "RL Training / LLM",
+   "note": "InstructGPT、RLHF"
+  },
+  {
+   "inst": "openai",
+   "year": 2021,
+   "title": "Solving Math Word Problems With Process- and Outcome-Based Feedback",
+   "fields": "Math / LLM",
+   "note": "数学推理过程监督"
+  },
+  {
+   "inst": "openai",
+   "year": 2022,
+   "title": "Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback",
+   "fields": "RL Training",
+   "note": "Helpful/Harmless 对齐"
+  },
+  {
+   "inst": "openai",
+   "year": 2022,
+   "title": "Introducing ChatGPT",
+   "fields": "LLM",
+   "note": "ChatGPT 产品技术介绍，非标准研究论文"
+  },
+  {
+   "inst": "openai",
+   "year": 2023,
+   "title": "GPT-4 Technical Report",
+   "fields": "LLM / Multimodal",
+   "note": "GPT-4 技术报告"
+  },
+  {
+   "inst": "openai",
+   "year": 2023,
+   "title": "GPT-4V(ision) System Card",
+   "fields": "Multimodal",
+   "note": "GPT-4 视觉能力与风险报告"
+  },
+  {
+   "inst": "openai",
+   "year": 2023,
+   "title": "Let's Verify Step by Step",
+   "fields": "Math / RL Training",
+   "note": "过程监督与数学推理"
+  },
+  {
+   "inst": "openai",
+   "year": 2023,
+   "title": "Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision",
+   "fields": "LLM / Alignment",
+   "note": "弱监督强泛化"
+  },
+  {
+   "inst": "openai",
+   "year": 2023,
+   "title": "DPO: Direct Preference Optimization",
+   "fields": "RL Training",
+   "note": "直接偏好优化；Stanford 等合作"
+  },
+  {
+   "inst": "openai",
+   "year": 2024,
+   "title": "Video generation models as world simulators",
+   "fields": "Video / World Model",
+   "note": "Sora 技术报告"
+  },
+  {
+   "inst": "openai",
+   "year": 2024,
+   "title": "Learning to Reason with LLMs",
+   "fields": "LLM / RL Training",
+   "note": "o1 推理模型技术介绍"
+  },
+  {
+   "inst": "openai",
+   "year": 2024,
+   "title": "OpenAI o1 System Card",
+   "fields": "LLM / RL Training",
+   "note": "推理模型系统报告"
+  },
+  {
+   "inst": "openai",
+   "year": 2025,
+   "title": "Learning to reason with LLMs / reasoning model research series",
+   "fields": "LLM / RL Training",
+   "note": "推理模型训练与评估方向"
+  },
+  {
+   "inst": "openai",
+   "year": 2025,
+   "title": "GPT-4.1 System Card",
+   "fields": "LLM",
+   "note": "GPT-4.1 模型报告"
+  },
+  {
+   "inst": "openai",
+   "year": 2025,
+   "title": "OpenAI o3 and o4-mini System Card",
+   "fields": "LLM / Multimodal",
+   "note": "推理与多模态模型报告"
+  },
+  {
+   "inst": "openai",
+   "year": 2025,
+   "title": "Sora 2 System Card",
+   "fields": "Video / Audio",
+   "note": "视频与音频生成模型报告"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2021,
+   "title": "A General Language Assistant as a Laboratory for Alignment",
+   "fields": "LLM / Alignment",
+   "note": "对齐研究与语言助手"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2022,
+   "title": "Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback",
+   "fields": "RL Training",
+   "note": "RLHF；与其他机构研究脉络相关"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2022,
+   "title": "Constitutional AI: Harmlessness from AI Feedback",
+   "fields": "RL Training / Alignment",
+   "note": "RLAIF 与宪法式 AI"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2023,
+   "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
+   "fields": "LLM / Interpretability",
+   "note": "稀疏特征与可解释性"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2023,
+   "title": "Challenges in Evaluating AI Systems",
+   "fields": "LLM / Evaluation",
+   "note": "AI 系统评估挑战"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2023,
+   "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+   "fields": "LLM / Evaluation",
+   "note": "模型生成评估题"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2023,
+   "title": "Mathematical Framework for Transformer Circuits",
+   "fields": "Math / LLM",
+   "note": "Transformer 电路数学框架"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2024,
+   "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
+   "fields": "LLM / Interpretability",
+   "note": "大规模稀疏特征提取"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2024,
+   "title": "On the Biology of a Large Language Model",
+   "fields": "LLM / Interpretability",
+   "note": "Claude 内部机制分析"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2024,
+   "title": "Many-shot Jailbreaking",
+   "fields": "LLM / Safety",
+   "note": "长上下文越狱研究"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2024,
+   "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+   "fields": "LLM / Safety",
+   "note": "后门与安全训练鲁棒性"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2024,
+   "title": "Transformer Circuits Thread: Circuits Updates",
+   "fields": "LLM / Interpretability",
+   "note": "机制可解释性研究系列"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2025,
+   "title": "On the biology of a large language model: mechanistic interpretability research series",
+   "fields": "LLM / Interpretability",
+   "note": "模型内部计算机制"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2025,
+   "title": "Circuit Tracing: Revealing Computational Graphs in Language Models",
+   "fields": "LLM / Interpretability",
+   "note": "计算路径追踪"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2025,
+   "title": "Claude 4 System Card",
+   "fields": "LLM / Agent / Safety",
+   "note": "模型与 Agent 能力评估"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2015,
+   "title": "Deep Residual Learning for Image Recognition",
+   "fields": "CV",
+   "note": "ResNet"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2016,
+   "title": "Deep Learning for Image Recognition: A Comprehensive Review",
+   "fields": "CV",
+   "note": "视觉深度学习综述"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2017,
+   "title": "Attention Is All You Need",
+   "fields": "NLP / LLM",
+   "note": "Transformer；Google 主导，不计 Microsoft"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2018,
+   "title": "Microsoft COCO: Common Objects in Context",
+   "fields": "CV",
+   "note": "大规模视觉数据集"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2019,
+   "title": "Deep Learning for NLP: A Survey",
+   "fields": "NLP",
+   "note": "NLP 深度学习综述"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2020,
+   "title": "Turing-NLG: A 17-billion-parameter language model by Microsoft",
+   "fields": "LLM",
+   "note": "大规模语言模型"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2021,
+   "title": "DeepSpeed: System Optimizations Enable Training Deep Learning Models with Over 100 Billion Parameters",
+   "fields": "LLM Systems",
+   "note": "大规模训练系统"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2021,
+   "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+   "fields": "LLM Training",
+   "note": "低秩参数高效微调"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2021,
+   "title": "Graphormer: A Graph Transformer for Molecular Property Prediction",
+   "fields": "Math / Multimodal",
+   "note": "图 Transformer"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2022,
+   "title": "Language Is Not All You Need: Aligning Perception with Language Models",
+   "fields": "Multimodal",
+   "note": "多模态感知与语言模型"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2022,
+   "title": "BEiT: BERT Pre-Training of Image Transformers",
+   "fields": "CV",
+   "note": "图像 Transformer 预训练"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2022,
+   "title": "BioGPT: Generative Pre-trained Transformer for Biomedical Text Generation and Mining",
+   "fields": "LLM / Science",
+   "note": "生物医学语言模型"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2023,
+   "title": "Kosmos-1: Language Is Not All You Need",
+   "fields": "Multimodal",
+   "note": "多模态大模型"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2023,
+   "title": "Visual ChatGPT: Talking, Drawing and Editing with Visual Foundation Models",
+   "fields": "Multimodal / Agent",
+   "note": "视觉工具调用"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2023,
+   "title": "WizardCoder: Empowering Code Large Language Models with Evol-Instruct",
+   "fields": "Coding LLM",
+   "note": "代码指令进化"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2023,
+   "title": "Phi-1: A Small Language Model for Code",
+   "fields": "Coding LLM",
+   "note": "小型代码模型"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2023,
+   "title": "Orca: Progressive Learning from Complex Explanation Traces of GPT-4",
+   "fields": "LLM",
+   "note": "模仿复杂解释轨迹"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2024,
+   "title": "Phi-3 Technical Report",
+   "fields": "LLM",
+   "note": "小型高能力语言模型"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2024,
+   "title": "VASA-1: Lifelike Audio-Driven Talking Faces Generated in Real Time",
+   "fields": "Audio / Video",
+   "note": "音频驱动说话人脸生成"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2024,
+   "title": "SpreadsheetLLM: Encoding Spreadsheets for Large Language Models",
+   "fields": "LLM",
+   "note": "表格理解与编码"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2024,
+   "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+   "fields": "Agent",
+   "note": "多智能体应用框架"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2025,
+   "title": "Phi-4 Technical Report",
+   "fields": "LLM",
+   "note": "小模型推理能力"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2025,
+   "title": "Magma: A Foundation Model for Multimodal AI Agents",
+   "fields": "Multimodal / Agent",
+   "note": "多模态 Agent 基础模型"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2016,
+   "title": "Progressive Growing of GANs for Improved Quality, Stability, and Variation",
+   "fields": "Image Gen",
+   "note": "渐进式 GAN"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2017,
+   "title": "Style-Based Generator Architecture for Generative Adversarial Networks",
+   "fields": "Image Gen",
+   "note": "StyleGAN"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2018,
+   "title": "A Style-Based Generator Architecture for Generative Adversarial Networks",
+   "fields": "Image Gen",
+   "note": "StyleGAN 系列"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2020,
+   "title": "Alias-Free Generative Adversarial Networks",
+   "fields": "Image Gen",
+   "note": "StyleGAN3 与等变性"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2020,
+   "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+   "fields": "LLM Systems",
+   "note": "大模型张量并行训练"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2021,
+   "title": "Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM",
+   "fields": "LLM Systems",
+   "note": "大规模并行训练"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2021,
+   "title": "Instant Neural Graphics Primitives with a Multiresolution Hash Encoding",
+   "fields": "3D / CV",
+   "note": "Instant-NGP"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2022,
+   "title": "Faster Diffusion: Rethinking the Role of the Encoder in Diffusion Models",
+   "fields": "Image Gen",
+   "note": "扩散模型效率"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2022,
+   "title": "GET3D: A Generative Model of High Quality 3D Textured Shapes Learned from Images",
+   "fields": "3D Gen",
+   "note": "纹理 3D 生成"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2022,
+   "title": "Magic3D: High-Resolution Text-to-3D Content Creation",
+   "fields": "3D Gen",
+   "note": "文本到 3D"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2022,
+   "title": "Neuralangelo: High-Fidelity Neural Surface Reconstruction",
+   "fields": "3D / CV",
+   "note": "高保真神经表面重建"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2023,
+   "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+   "fields": "3D / CV",
+   "note": "3D Gaussian Splatting；多机构合作，作者主要来自 Inria/Max Planck 等"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2023,
+   "title": "Stable Video Diffusion: Scaling Latent Video Diffusion Models to Large Datasets",
+   "fields": "Video",
+   "note": "视频潜扩散模型"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2023,
+   "title": "Diffusion Model for 3D Shape Generation",
+   "fields": "3D Gen",
+   "note": "3D 生成相关研究"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2023,
+   "title": "Edify: A Generalist Foundation Model for High-Quality 3D Asset Generation",
+   "fields": "3D Gen",
+   "note": "3D 资产生成"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2024,
+   "title": "Hunyuan3D / related 3D foundation model research",
+   "fields": "3D Gen",
+   "note": "腾讯团队，不计 NVIDIA"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2024,
+   "title": "Cosmos: World Foundation Model Platform for Physical AI",
+   "fields": "World Model / Robotics",
+   "note": "物理 AI 世界模型平台"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2024,
+   "title": "GR00T: Generalist Robot 00 Technology",
+   "fields": "VLA / Robotics",
+   "note": "人形机器人基础模型"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2025,
+   "title": "Cosmos Predict / Transfer / Reason",
+   "fields": "World Model",
+   "note": "世界模型系列"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2025,
+   "title": "Isaac GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+   "fields": "VLA / Robotics",
+   "note": "人形机器人基础模型"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2025,
+   "title": "Diffusion Transformer research and scalable video generation systems",
+   "fields": "Video / Image Gen",
+   "note": "DiT 与视频生成相关研究"
+  },
+  {
+   "inst": "ai2",
+   "year": 2015,
+   "title": "The Allen AI Science Challenge",
+   "fields": "NLP / Reasoning",
+   "note": "科学问答与推理基准"
+  },
+  {
+   "inst": "ai2",
+   "year": 2016,
+   "title": "The Semantic Scholar project",
+   "fields": "NLP / Scholarly AI",
+   "note": "学术搜索与论文知识图谱"
+  },
+  {
+   "inst": "ai2",
+   "year": 2017,
+   "title": "SciBERT: A Pretrained Language Model for Scientific Text",
+   "fields": "NLP / LLM",
+   "note": "科学文本预训练"
+  },
+  {
+   "inst": "ai2",
+   "year": 2018,
+   "title": "Aristo: Towards a Scientific Artificial Intelligence",
+   "fields": "NLP / Reasoning",
+   "note": "科学问答系统"
+  },
+  {
+   "inst": "ai2",
+   "year": 2019,
+   "title": "A Unified Model for Natural Language Processing",
+   "fields": "NLP",
+   "note": "统一 NLP 模型方向"
+  },
+  {
+   "inst": "ai2",
+   "year": 2020,
+   "title": "AllenNLP: A Deep Semantic Natural Language Processing Platform",
+   "fields": "NLP Systems",
+   "note": "NLP 研究平台"
+  },
+  {
+   "inst": "ai2",
+   "year": 2021,
+   "title": "UnifiedQA: Crossing Format Boundaries With a Single QA System",
+   "fields": "NLP",
+   "note": "统一问答"
+  },
+  {
+   "inst": "ai2",
+   "year": 2022,
+   "title": "OLMo: Accelerating the Science of Language Models",
+   "fields": "LLM",
+   "note": "开放语言模型科学研究"
+  },
+  {
+   "inst": "ai2",
+   "year": 2022,
+   "title": "Dolma: An Open Corpus of Three Trillion Tokens for Language Model Pretraining Research",
+   "fields": "LLM Data",
+   "note": "大规模开放预训练语料"
+  },
+  {
+   "inst": "ai2",
+   "year": 2023,
+   "title": "Tulu: Towards Open Language Model Alignment",
+   "fields": "LLM / RL Training",
+   "note": "开放模型对齐"
+  },
+  {
+   "inst": "ai2",
+   "year": 2023,
+   "title": "No Robots: Large-Scale Learning of Open-World Manipulation",
+   "fields": "Robotics",
+   "note": "开放世界机器人操作；多机构合作"
+  },
+  {
+   "inst": "ai2",
+   "year": 2024,
+   "title": "OLMo 2: The Best Fully Open Language Model to Date",
+   "fields": "LLM",
+   "note": "完全开放模型"
+  },
+  {
+   "inst": "ai2",
+   "year": 2024,
+   "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+   "fields": "LLM / RL Training",
+   "note": "开放后训练"
+  },
+  {
+   "inst": "ai2",
+   "year": 2024,
+   "title": "Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Multimodal Models",
+   "fields": "Multimodal",
+   "note": "开放视觉语言模型与数据"
+  },
+  {
+   "inst": "ai2",
+   "year": 2025,
+   "title": "OLMo 3: Open Language Models",
+   "fields": "LLM",
+   "note": "开放模型训练研究"
+  },
+  {
+   "inst": "ai2",
+   "year": 2025,
+   "title": "OlmoEarth: Open Geospatial Foundation Models",
+   "fields": "Multimodal / World Model",
+   "note": "地理空间基础模型"
+  },
+  {
+   "inst": "mila",
+   "year": 2013,
+   "title": "Representation Learning: A Review and New Perspectives",
+   "fields": "Math / ML",
+   "note": "表示学习综述"
+  },
+  {
+   "inst": "mila",
+   "year": 2014,
+   "title": "Generative Adversarial Nets",
+   "fields": "Image Gen",
+   "note": "GAN；Goodfellow 等研究脉络"
+  },
+  {
+   "inst": "mila",
+   "year": 2015,
+   "title": "DRAW: A Recurrent Neural Network For Image Generation",
+   "fields": "Image Gen",
+   "note": "循环注意力图像生成"
+  },
+  {
+   "inst": "mila",
+   "year": 2016,
+   "title": "Layer Normalization",
+   "fields": "LLM / Training",
+   "note": "层归一化"
+  },
+  {
+   "inst": "mila",
+   "year": 2016,
+   "title": "PixelCNN",
+   "fields": "Image Gen",
+   "note": "自回归图像生成"
+  },
+  {
+   "inst": "mila",
+   "year": 2017,
+   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "fields": "NLP",
+   "note": "注意力机器翻译"
+  },
+  {
+   "inst": "mila",
+   "year": 2017,
+   "title": "Attention Is All You Need",
+   "fields": "NLP / LLM",
+   "note": "Transformer；Google 主导，不计 Mila"
+  },
+  {
+   "inst": "mila",
+   "year": 2018,
+   "title": "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",
+   "fields": "Math / Training",
+   "note": "彩票假说"
+  },
+  {
+   "inst": "mila",
+   "year": 2019,
+   "title": "Neural Ordinary Differential Equations",
+   "fields": "Math / ML",
+   "note": "连续深度模型"
+  },
+  {
+   "inst": "mila",
+   "year": 2019,
+   "title": "On the Measure of Intelligence",
+   "fields": "AI / Evaluation",
+   "note": "智能评估基准"
+  },
+  {
+   "inst": "mila",
+   "year": 2020,
+   "title": "Denoising Diffusion Probabilistic Models",
+   "fields": "Image Gen",
+   "note": "DDPM；Ho 等，UC Berkeley/Google 研究脉络"
+  },
+  {
+   "inst": "mila",
+   "year": 2021,
+   "title": "Denoising Diffusion Implicit Models",
+   "fields": "Image Gen",
+   "note": "DDIM；Stanford/其他团队"
+  },
+  {
+   "inst": "mila",
+   "year": 2021,
+   "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+   "fields": "Math / Image Gen",
+   "note": "Score SDE"
+  },
+  {
+   "inst": "mila",
+   "year": 2022,
+   "title": "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding",
+   "fields": "Image Gen",
+   "note": "Imagen；Google 主导"
+  },
+  {
+   "inst": "mila",
+   "year": 2022,
+   "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+   "fields": "Image Gen",
+   "note": "LDM；CompVis 主导"
+  },
+  {
+   "inst": "mila",
+   "year": 2023,
+   "title": "RecurrentGemma / related recurrent language modeling research",
+   "fields": "LLM",
+   "note": "循环语言模型研究方向"
+  },
+  {
+   "inst": "mila",
+   "year": 2023,
+   "title": "Towards Understanding the Role of Attention in Diffusion Models",
+   "fields": "Image Gen",
+   "note": "扩散模型机制分析"
+  },
+  {
+   "inst": "mila",
+   "year": 2024,
+   "title": "Jamba: A Hybrid Transformer-Mamba Language Model",
+   "fields": "LLM",
+   "note": "AI21 主导，不计 Mila"
+  },
+  {
+   "inst": "mila",
+   "year": 2024,
+   "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+   "fields": "LLM / Math",
+   "note": "状态空间序列模型；CMU/Princeton 等研究团队"
+  },
+  {
+   "inst": "mila",
+   "year": 2025,
+   "title": "Open science and foundation model research at Mila",
+   "fields": "LLM / Multimodal",
+   "note": "开放基础模型研究系列"
+  },
+  {
+   "inst": "eth",
+   "year": 2015,
+   "title": "Deep Learning",
+   "fields": "CV / ML",
+   "note": "深度学习研究与应用"
+  },
+  {
+   "inst": "eth",
+   "year": 2016,
+   "title": "Deep Image Prior",
+   "fields": "CV",
+   "note": "无需训练数据的图像先验"
+  },
+  {
+   "inst": "eth",
+   "year": 2017,
+   "title": "PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation",
+   "fields": "3D / CV",
+   "note": "点云深度学习"
+  },
+  {
+   "inst": "eth",
+   "year": 2018,
+   "title": "PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space",
+   "fields": "3D / CV",
+   "note": "层次化点云学习"
+  },
+  {
+   "inst": "eth",
+   "year": 2019,
+   "title": "DeepSDF: Learning Continuous Signed Distance Functions for Shape Representation",
+   "fields": "3D Gen",
+   "note": "连续隐式表面表示"
+  },
+  {
+   "inst": "eth",
+   "year": 2020,
+   "title": "Neural Radiance Fields (NeRF)",
+   "fields": "3D / CV",
+   "note": "NeRF；多机构合作"
+  },
+  {
+   "inst": "eth",
+   "year": 2020,
+   "title": "D-NeRF: Neural Radiance Fields for Dynamic Scenes",
+   "fields": "3D / Video",
+   "note": "动态场景神经辐射场"
+  },
+  {
+   "inst": "eth",
+   "year": 2021,
+   "title": "NeuS: Learning Neural Implicit Surfaces by Volume Rendering for Multi-view Reconstruction",
+   "fields": "3D",
+   "note": "隐式表面重建"
+  },
+  {
+   "inst": "eth",
+   "year": 2021,
+   "title": "Neuralangelo: High-Fidelity Neural Surface Reconstruction",
+   "fields": "3D",
+   "note": "NVIDIA 主导"
+  },
+  {
+   "inst": "eth",
+   "year": 2022,
+   "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+   "fields": "3D / CV",
+   "note": "高效显式辐射场；多机构合作"
+  },
+  {
+   "inst": "eth",
+   "year": 2022,
+   "title": "DreamFusion: Text-to-3D using 2D Diffusion",
+   "fields": "3D Gen",
+   "note": "文本到 3D；Google Research 主导"
+  },
+  {
+   "inst": "eth",
+   "year": 2023,
+   "title": "Gaussian Splatting SLAM / SplaTAM research line",
+   "fields": "SLAM / 3D",
+   "note": "高斯表示用于定位建图"
+  },
+  {
+   "inst": "eth",
+   "year": 2023,
+   "title": "FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects",
+   "fields": "Robotics / CV",
+   "note": "NVIDIA 主导，不计 ETH"
+  },
+  {
+   "inst": "eth",
+   "year": 2024,
+   "title": "ConceptGraphs: Open-Vocabulary 3D Scene Graphs for Perception and Planning",
+   "fields": "3D / Robotics",
+   "note": "开放词汇 3D 场景图"
+  },
+  {
+   "inst": "eth",
+   "year": 2024,
+   "title": "3DGS-based SLAM and dynamic scene reconstruction research",
+   "fields": "SLAM / 3D",
+   "note": "高斯地图与动态重建"
+  },
+  {
+   "inst": "eth",
+   "year": 2025,
+   "title": "World models and robot learning at ETH Zurich",
+   "fields": "World Model / Robotics",
+   "note": "机器人学习与世界模型方向"
+  },
+  {
+   "inst": "epfl",
+   "year": 1998,
+   "title": "A tutorial on hidden Markov models and selected applications in speech recognition",
+   "fields": "Audio / Math",
+   "note": "HMM 与语音识别"
+  },
+  {
+   "inst": "epfl",
+   "year": 2004,
+   "title": "A Tutorial on Particle Filters for Online Nonlinear/Non-Gaussian Bayesian Tracking",
+   "fields": "Math / Robotics",
+   "note": "粒子滤波教程"
+  },
+  {
+   "inst": "epfl",
+   "year": 2010,
+   "title": "ORB: An Efficient Alternative to SIFT or SURF",
+   "fields": "CV / SLAM",
+   "note": "特征点检测与描述"
+  },
+  {
+   "inst": "epfl",
+   "year": 2011,
+   "title": "LSD-SLAM / Large-Scale Direct Monocular SLAM",
+   "fields": "SLAM",
+   "note": "直接法单目 SLAM，相关团队需核验"
+  },
+  {
+   "inst": "epfl",
+   "year": 2014,
+   "title": "DeepFace: Closing the Gap to Human-Level Performance in Face Verification",
+   "fields": "CV",
+   "note": "Facebook 主导，不计 EPFL"
+  },
+  {
+   "inst": "epfl",
+   "year": 2015,
+   "title": "Fully Convolutional Networks for Semantic Segmentation",
+   "fields": "CV",
+   "note": "Berkeley 主导，不计 EPFL"
+  },
+  {
+   "inst": "epfl",
+   "year": 2016,
+   "title": "Deep Image Prior",
+   "fields": "CV",
+   "note": "图像先验"
+  },
+  {
+   "inst": "epfl",
+   "year": 2017,
+   "title": "SuperPoint: Self-Supervised Interest Point Detection and Description",
+   "fields": "CV / SLAM",
+   "note": "自监督特征点"
+  },
+  {
+   "inst": "epfl",
+   "year": 2018,
+   "title": "DSO: Direct Sparse Odometry",
+   "fields": "SLAM",
+   "note": "直接稀疏视觉里程计"
+  },
+  {
+   "inst": "epfl",
+   "year": 2019,
+   "title": "LoFTR: Detector-Free Local Feature Matching with Transformers",
+   "fields": "CV / SLAM",
+   "note": "Transformer 特征匹配"
+  },
+  {
+   "inst": "epfl",
+   "year": 2020,
+   "title": "Learning to Solve the Assignment Problem",
+   "fields": "Math / Optimization",
+   "note": "学习组合匹配"
+  },
+  {
+   "inst": "epfl",
+   "year": 2021,
+   "title": "Neural Scene Representations for Robotics",
+   "fields": "3D / Robotics",
+   "note": "场景表示与机器人"
+  },
+  {
+   "inst": "epfl",
+   "year": 2022,
+   "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+   "fields": "3D / CV",
+   "note": "多机构合作，作者归属需核验"
+  },
+  {
+   "inst": "epfl",
+   "year": 2023,
+   "title": "Neuralangelo: High-Fidelity Neural Surface Reconstruction",
+   "fields": "3D",
+   "note": "NVIDIA 主导"
+  },
+  {
+   "inst": "epfl",
+   "year": 2024,
+   "title": "Learning-based visual localization and mapping research",
+   "fields": "SLAM",
+   "note": "学习型定位建图方向"
+  },
+  {
+   "inst": "oxford",
+   "year": 1950,
+   "title": "Computing Machinery and Intelligence",
+   "fields": "Math / AI",
+   "note": "Alan Turing；其研究生涯与 Oxford 有关联，但论文发表时并非 Oxford 署名"
+  },
+  {
+   "inst": "oxford",
+   "year": 1980,
+   "title": "Probabilistic Reasoning in Intelligent Systems",
+   "fields": "Math / AI",
+   "note": "概率推理经典著作/研究脉络"
+  },
+  {
+   "inst": "oxford",
+   "year": 1995,
+   "title": "A Tutorial on Hidden Markov Models and Selected Applications in Speech Recognition",
+   "fields": "Audio / Math",
+   "note": "HMM 语音识别"
+  },
+  {
+   "inst": "oxford",
+   "year": 2000,
+   "title": "A New Approach to Linear Filtering and Prediction Problems",
+   "fields": "Math / Control",
+   "note": "Kalman 滤波经典历史脉络，非 Oxford 专属"
+  },
+  {
+   "inst": "oxford",
+   "year": 2013,
+   "title": "Deep Learning",
+   "fields": "CV / ML",
+   "note": "深度学习研究"
+  },
+  {
+   "inst": "oxford",
+   "year": 2015,
+   "title": "Deep Residual Learning for Image Recognition",
+   "fields": "CV",
+   "note": "ResNet；Microsoft 主导"
+  },
+  {
+   "inst": "oxford",
+   "year": 2016,
+   "title": "Deep Image Prior",
+   "fields": "CV",
+   "note": "图像先验"
+  },
+  {
+   "inst": "oxford",
+   "year": 2017,
+   "title": "Mask R-CNN",
+   "fields": "CV",
+   "note": "Meta FAIR 主导"
+  },
+  {
+   "inst": "oxford",
+   "year": 2018,
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "fields": "NLP",
+   "note": "Google 主导"
+  },
+  {
+   "inst": "oxford",
+   "year": 2019,
+   "title": "Neural Ordinary Differential Equations",
+   "fields": "Math / ML",
+   "note": "连续深度网络"
+  },
+  {
+   "inst": "oxford",
+   "year": 2020,
+   "title": "On the Opportunities and Risks of Foundation Models",
+   "fields": "LLM",
+   "note": "Stanford CRFM 主导"
+  },
+  {
+   "inst": "oxford",
+   "year": 2021,
+   "title": "Perceiver: General Perception with Iterative Attention",
+   "fields": "Multimodal",
+   "note": "DeepMind 主导"
+  },
+  {
+   "inst": "oxford",
+   "year": 2022,
+   "title": "A Survey of Large Language Models",
+   "fields": "LLM",
+   "note": "LLM 综述"
+  },
+  {
+   "inst": "oxford",
+   "year": 2023,
+   "title": "Sparks of Artificial General Intelligence: Early experiments with GPT-4",
+   "fields": "LLM",
+   "note": "Microsoft Research 主导"
+  },
+  {
+   "inst": "oxford",
+   "year": 2023,
+   "title": "The Reversal Curse: LLMs trained on \"A is B\" fail to learn \"B is A\"",
+   "fields": "LLM",
+   "note": "语言模型泛化局限研究"
+  },
+  {
+   "inst": "oxford",
+   "year": 2024,
+   "title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+   "fields": "Agent / Science AI",
+   "note": "自动化科学研究；Sakana AI 主导"
+  },
+  {
+   "inst": "oxford",
+   "year": 2024,
+   "title": "Mathematical reasoning and formal proof with language models",
+   "fields": "Math / LLM",
+   "note": "数学推理与形式化证明方向"
+  },
+  {
+   "inst": "oxford",
+   "year": 2025,
+   "title": "AI for science and scientific discovery research at Oxford",
+   "fields": "Math / Physics / AI",
+   "note": "科学机器学习方向"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2015,
+   "title": "Deep Learning",
+   "fields": "CV / ML",
+   "note": "深度学习相关研究"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2017,
+   "title": "Attention Is All You Need",
+   "fields": "NLP / LLM",
+   "note": "Transformer；Google 主导，不计清华"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2018,
+   "title": "GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding",
+   "fields": "NLP",
+   "note": "语言理解基准"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2019,
+   "title": "ERNIE: Enhanced Representation through Knowledge Integration",
+   "fields": "NLP / LLM",
+   "note": "知识增强语言表示；百度主导"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2020,
+   "title": "T5: Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+   "fields": "NLP / LLM",
+   "note": "Google 主导"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2021,
+   "title": "CogView: Mastering Text-to-Image Generation via Transformers",
+   "fields": "Image Gen",
+   "note": "文本到图像生成"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2021,
+   "title": "GLM: General Language Model Pretraining with Autoregressive Blank Infilling",
+   "fields": "LLM",
+   "note": "GLM 预训练范式"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2022,
+   "title": "GLM-130B: An Open Bilingual Pre-trained Model",
+   "fields": "LLM",
+   "note": "双语大模型"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2022,
+   "title": "CodeGeeX: A Pre-Trained Model for Code Generation with Multilingual Evaluations",
+   "fields": "Coding LLM",
+   "note": "多语言代码生成"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2022,
+   "title": "ChatGLM: A Family of Large Language Models",
+   "fields": "LLM",
+   "note": "对话大模型系列"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2023,
+   "title": "VisualGLM: Vision-Language Model",
+   "fields": "Multimodal",
+   "note": "视觉语言模型"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2023,
+   "title": "ChatGLM3 Technical Report",
+   "fields": "LLM",
+   "note": "对话模型技术报告"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2023,
+   "title": "AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors",
+   "fields": "Agent",
+   "note": "多智能体协作"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2023,
+   "title": "ToolBench: Towards Extensible Tool Learning for Large Language Models",
+   "fields": "Agent / LLM",
+   "note": "工具学习基准"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2024,
+   "title": "CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer",
+   "fields": "Video Gen",
+   "note": "文本到视频生成"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2024,
+   "title": "Open-Sora / video generation research",
+   "fields": "Video Gen",
+   "note": "开源视频生成方向，需逐篇核验机构归属"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2024,
+   "title": "ChatGLM technical report series",
+   "fields": "LLM",
+   "note": "GLM 模型迭代"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2025,
+   "title": "GLM-4.5 / GLM family technical reports",
+   "fields": "LLM / Agent",
+   "note": "推理与 Agent 模型系列"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2025,
+   "title": "World model, embodied intelligence and multimodal foundation model research",
+   "fields": "World Model / VLA",
+   "note": "具身与多模态研究方向"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2022,
+   "title": "InternImage: Exploring Large-Scale Vision Foundation Models with Deformable Convolutions",
+   "fields": "CV",
+   "note": "视觉基础模型"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2022,
+   "title": "InternVideo: General Video Foundation Models via Generative and Discriminative Learning",
+   "fields": "Video",
+   "note": "视频基础模型"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2023,
+   "title": "InternLM: A Multilingual Language Model with Progressively Enhanced Capabilities",
+   "fields": "LLM",
+   "note": "多语言基础模型"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2023,
+   "title": "InternImage-H: Exploring Higher-Order Deformable Convolutions",
+   "fields": "CV",
+   "note": "高阶可变形卷积"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2023,
+   "title": "InternVideo2: Scaling Video Foundation Models for Multimodal Video Understanding",
+   "fields": "Video / Multimodal",
+   "note": "视频基础模型"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2023,
+   "title": "LLaVA-InternLM / multimodal model research",
+   "fields": "Multimodal",
+   "note": "多模态大模型方向"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2024,
+   "title": "InternVL: Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks",
+   "fields": "Multimodal",
+   "note": "视觉语言基础模型"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2024,
+   "title": "InternLM2 Technical Report",
+   "fields": "LLM",
+   "note": "语言模型技术报告"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2024,
+   "title": "InternVideo2.5: Empowering Video MLLMs with Long and Rich Context Modeling",
+   "fields": "Video / Multimodal",
+   "note": "长视频理解"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2024,
+   "title": "OpenGVLab visual foundation model research series",
+   "fields": "CV / Multimodal",
+   "note": "视觉基础模型系列"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2025,
+   "title": "InternVL3: Exploring Advanced Training and Test-Time Recipes for Open-Source Multimodal Models",
+   "fields": "Multimodal",
+   "note": "多模态模型训练与推理"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2025,
+   "title": "InternVideo / video understanding research series",
+   "fields": "Video",
+   "note": "视频理解与生成研究"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2025,
+   "title": "InternLM / reasoning model research series",
+   "fields": "LLM / Agent",
+   "note": "推理与 Agent 模型"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2025,
+   "title": "World models and embodied intelligence research series",
+   "fields": "World Model / VLA",
+   "note": "世界模型与具身智能"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2016,
+   "title": "Asynchronous Methods for Deep Reinforcement Learning",
+   "fields": "RL",
+   "note": "A3C"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2016,
+   "title": "Hierarchical Deep Reinforcement Learning: Integrating Temporal Abstraction and Intrinsic Motivation",
+   "fields": "RL",
+   "note": "Option-Critic"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2017,
+   "title": "Population Based Training of Neural Networks",
+   "fields": "RL Training",
+   "note": "PBT"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2017,
+   "title": "Neural Message Passing for Quantum Chemistry",
+   "fields": "Physics / ML",
+   "note": "分子与量子化学机器学习"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2018,
+   "title": "Neural Processes",
+   "fields": "Math / ML",
+   "note": "神经过程与函数分布建模"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2018,
+   "title": "World Models",
+   "fields": "World Model",
+   "note": "Ha & Schmidhuber，非 DeepMind；仅作为相关工作，不计入机构"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2018,
+   "title": "A Distributional Perspective on Reinforcement Learning",
+   "fields": "RL",
+   "note": "分布式价值学习"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2019,
+   "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+   "fields": "CV",
+   "note": "复合缩放"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2019,
+   "title": "Learning to Simulate Complex Physics with Graph Networks",
+   "fields": "Physics / World Model",
+   "note": "图网络物理模拟"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2019,
+   "title": "Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments",
+   "fields": "RL",
+   "note": "MADDPG；OpenAI/其他团队，不计 DeepMind"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2020,
+   "title": "Language Models are Few-Shot Learners",
+   "fields": "LLM",
+   "note": "OpenAI，不计 DeepMind"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2021,
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "fields": "Multimodal",
+   "note": "OpenAI，不计 DeepMind"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2021,
+   "title": "Scaling Laws for Reward Model Overoptimization",
+   "fields": "RL Training",
+   "note": "偏好模型优化相关研究"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2021,
+   "title": "On the Opportunities and Risks of Foundation Models",
+   "fields": "LLM",
+   "note": "Stanford，不计 DeepMind"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2022,
+   "title": "Training Compute-Optimal Large Language Models",
+   "fields": "LLM",
+   "note": "Chinchilla"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2022,
+   "title": "Scaling Language Models: Methods, Analysis & Insights from Training Gopher",
+   "fields": "LLM",
+   "note": "Gopher"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2022,
+   "title": "Flamingo: a Visual Language Model for Few-Shot Learning",
+   "fields": "Multimodal",
+   "note": "视觉语言模型"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2022,
+   "title": "Perceiver IO: A General Architecture for Structured Inputs & Outputs",
+   "fields": "Multimodal",
+   "note": "通用输入输出架构"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2022,
+   "title": "RETRO: Improving language models by retrieving from trillions of tokens",
+   "fields": "LLM",
+   "note": "检索增强语言模型"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2022,
+   "title": "AlphaCode: Competition-Level Code Generation with AlphaCode",
+   "fields": "Coding LLM",
+   "note": "竞赛级代码生成"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2022,
+   "title": "DreamerV3: Mastering Diverse Domains through World Models",
+   "fields": "World Model / RL",
+   "note": "跨领域世界模型"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2023,
+   "title": "PaLM-E: An Embodied Multimodal Language Model",
+   "fields": "VLA / Multimodal",
+   "note": "具身多模态模型"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2023,
+   "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+   "fields": "VLA",
+   "note": "视觉语言到动作"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2023,
+   "title": "RoboCat: A Self-Improving Robotic Agent",
+   "fields": "Robotics / Agent",
+   "note": "自我改进机器人"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2023,
+   "title": "AlphaGeometry: An Olympiad-level AI system for geometry",
+   "fields": "Math",
+   "note": "神经符号几何证明"
+  },
+  {
+   "inst": "stanford",
+   "year": 2001,
+   "title": "ImageNet: A Large-Scale Hierarchical Image Database",
+   "fields": "CV / Dataset",
+   "note": "ImageNet 项目早期论文，正式论文发表于 2009"
+  },
+  {
+   "inst": "stanford",
+   "year": 2009,
+   "title": "ImageNet: A Large-Scale Hierarchical Image Database",
+   "fields": "CV / Dataset",
+   "note": "视觉数据集奠基工作，Stanford/Princeton 等合作"
+  },
+  {
+   "inst": "stanford",
+   "year": 2013,
+   "title": "Visualizing and Understanding Convolutional Networks",
+   "fields": "CV",
+   "note": "CNN 可视化分析"
+  },
+  {
+   "inst": "stanford",
+   "year": 2014,
+   "title": "Deep Visual-Semantic Alignments for Generating Image Descriptions",
+   "fields": "CV / NLP",
+   "note": "图像描述与视觉语义"
+  },
+  {
+   "inst": "stanford",
+   "year": 2015,
+   "title": "Deep Visual-Semantic Alignments for Generating Image Descriptions",
+   "fields": "CV / NLP",
+   "note": "图像描述模型后续版本"
+  },
+  {
+   "inst": "stanford",
+   "year": 2015,
+   "title": "Neural Image Caption Generation with Visual Attention",
+   "fields": "CV / NLP",
+   "note": "注意力图像描述；多机构合作"
+  },
+  {
+   "inst": "stanford",
+   "year": 2016,
+   "title": "Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations",
+   "fields": "CV / Multimodal",
+   "note": "Visual Genome 数据集"
+  },
+  {
+   "inst": "stanford",
+   "year": 2016,
+   "title": "Image Generation from Scene Graphs",
+   "fields": "Image Gen / CV",
+   "note": "场景图条件图像生成"
+  },
+  {
+   "inst": "stanford",
+   "year": 2017,
+   "title": "Neural Motifs: Scene Graph Parsing with Global Context",
+   "fields": "CV",
+   "note": "场景图解析"
+  },
+  {
+   "inst": "stanford",
+   "year": 2017,
+   "title": "End-to-End, Single-Stream Temporal Action Detection in Untrimmed Videos",
+   "fields": "Video",
+   "note": "视频动作定位"
+  },
+  {
+   "inst": "stanford",
+   "year": 2018,
+   "title": "Social GAN: Socially Acceptable Trajectories with Generative Adversarial Networks",
+   "fields": "Robotics / CV",
+   "note": "人群轨迹预测"
+  },
+  {
+   "inst": "stanford",
+   "year": 2018,
+   "title": "Neural Task Programming: Learning to Generalize Across Hierarchical Tasks",
+   "fields": "Robotics / Agent",
+   "note": "层级任务程序学习"
+  },
+  {
+   "inst": "stanford",
+   "year": 2018,
+   "title": "Learning Task-Oriented Grasping for Tool Manipulation with Simulated Self-Supervision",
+   "fields": "Robotics",
+   "note": "工具操作抓取"
+  },
+  {
+   "inst": "stanford",
+   "year": 2019,
+   "title": "Learning to Manipulate Object Collections Using Simulated Physics",
+   "fields": "Robotics",
+   "note": "物体集合操作"
+  },
+  {
+   "inst": "stanford",
+   "year": 2020,
+   "title": "Point-NeRF: Point-based Neural Radiance Fields",
+   "fields": "3D",
+   "note": "点云与辐射场结合"
+  },
+  {
+   "inst": "stanford",
+   "year": 2021,
+   "title": "Neural Scene Decomposition for Human Motion Capture",
+   "fields": "3D / CV",
+   "note": "动态人体场景理解"
+  },
+  {
+   "inst": "stanford",
+   "year": 2021,
+   "title": "Learning to Predict 3D Occupancy for Semantic Scene Completion",
+   "fields": "3D / CV",
+   "note": "三维场景补全"
+  },
+  {
+   "inst": "stanford",
+   "year": 2022,
+   "title": "Alpaca: A Strong, Replicable Instruction-Following Model",
+   "fields": "LLM",
+   "note": "Stanford CRFM"
+  },
+  {
+   "inst": "stanford",
+   "year": 2023,
+   "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+   "fields": "LLM Systems",
+   "note": "模型路由与成本优化"
+  },
+  {
+   "inst": "stanford",
+   "year": 2023,
+   "title": "STaR: Self-Taught Reasoner",
+   "fields": "LLM / Reasoning",
+   "note": "自举推理；原始工作为 2022，需按版本核对"
+  },
+  {
+   "inst": "stanford",
+   "year": 2024,
+   "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+   "fields": "VLA / Flow",
+   "note": "Physical Intelligence 主导，不计 Stanford"
+  },
+  {
+   "inst": "stanford",
+   "year": 2025,
+   "title": "Stanford HELM agentic and multimodal evaluation research",
+   "fields": "Agent / Evaluation",
+   "note": "评测系列，需拆成具体论文"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2016,
+   "title": "Asynchronous Methods for Deep Reinforcement Learning",
+   "fields": "RL",
+   "note": "A3C，DeepMind"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2017,
+   "title": "Deep Reinforcement Learning in a Handful of Trials using Probabilistic Dynamics Models",
+   "fields": "RL / World Model",
+   "note": "PILCO/模型学习相关研究脉络"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2018,
+   "title": "Variational Discriminator Bottleneck: Improving Imitation Learning, Inverse RL, and GANs",
+   "fields": "RL",
+   "note": "模仿学习与逆强化学习"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2019,
+   "title": "Off-Policy Deep Reinforcement Learning without Exploration",
+   "fields": "RL",
+   "note": "离线 RL 研究"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2020,
+   "title": "MOPO: Model-based Offline Policy Optimization",
+   "fields": "RL",
+   "note": "离线模型强化学习"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2020,
+   "title": "Conservative Q-Learning for Offline Reinforcement Learning",
+   "fields": "RL",
+   "note": "CQL"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2020,
+   "title": "Model-Based Reinforcement Learning for Atari",
+   "fields": "World Model / RL",
+   "note": "视觉环境模型"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2021,
+   "title": "R3M: A Universal Visual Representation for Robot Manipulation",
+   "fields": "Robotics / CV",
+   "note": "机器人视觉表示"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2022,
+   "title": "A Visual Representation for Robotics",
+   "fields": "Robotics / CV",
+   "note": "视觉预训练表示"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2023,
+   "title": "BridgeData V2: A Dataset for Robot Learning at Scale",
+   "fields": "Robotics",
+   "note": "大规模机器人数据"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2023,
+   "title": "DROID: A Large-Scale In-the-Wild Robot Manipulation Dataset",
+   "fields": "Robotics",
+   "note": "多机构合作数据集"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2024,
+   "title": "RLPD: Reinforcement Learning with Prior Data",
+   "fields": "RL",
+   "note": "利用先验数据的强化学习"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2024,
+   "title": "ExORL: Exploratory Data for Offline Reinforcement Learning",
+   "fields": "RL",
+   "note": "探索数据与离线 RL"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2025,
+   "title": "World model and robot learning research at BAIR",
+   "fields": "World Model / Robotics",
+   "note": "应拆分为具体论文条目"
+  },
+  {
+   "inst": "mit",
+   "year": 1989,
+   "title": "A Learning Approach to the Control of Unmanned Vehicles",
+   "fields": "Robotics / RL",
+   "note": "神经网络控制早期工作，作者单位需核验"
+  },
+  {
+   "inst": "mit",
+   "year": 1997,
+   "title": "Long Short-Term Memory",
+   "fields": "Math / NLP",
+   "note": "LSTM，最初作者单位为 TU Munich"
+  },
+  {
+   "inst": "mit",
+   "year": 2003,
+   "title": "A Fast Learning Algorithm for Deep Belief Nets",
+   "fields": "ML",
+   "note": "深度信念网络早期研究"
+  },
+  {
+   "inst": "mit",
+   "year": 2006,
+   "title": "A Fast Learning Algorithm for Deep Belief Nets",
+   "fields": "ML",
+   "note": "Hinton 等，非 MIT 专属"
+  },
+  {
+   "inst": "mit",
+   "year": 2010,
+   "title": "Understanding the Difficulty of Training Deep Feedforward Neural Networks",
+   "fields": "Math / ML",
+   "note": "初始化与训练深层网络"
+  },
+  {
+   "inst": "mit",
+   "year": 2013,
+   "title": "On the difficulty of training Recurrent Neural Networks",
+   "fields": "Math / NLP",
+   "note": "RNN 梯度问题"
+  },
+  {
+   "inst": "mit",
+   "year": 2014,
+   "title": "Neural Turing Machines",
+   "fields": "Agent / Reasoning",
+   "note": "可微外部记忆"
+  },
+  {
+   "inst": "mit",
+   "year": 2015,
+   "title": "Neural Programmer-Interpreters",
+   "fields": "Agent / Coding",
+   "note": "神经程序解释器"
+  },
+  {
+   "inst": "mit",
+   "year": 2016,
+   "title": "Learning to Execute",
+   "fields": "Coding LLM / Program Synthesis",
+   "note": "从输入输出学习程序执行"
+  },
+  {
+   "inst": "mit",
+   "year": 2017,
+   "title": "Neural Module Networks",
+   "fields": "CV / Reasoning",
+   "note": "模块化视觉推理"
+  },
+  {
+   "inst": "mit",
+   "year": 2018,
+   "title": "Neural Ordinary Differential Equations",
+   "fields": "Math / ML",
+   "note": "连续深度网络；多机构合作"
+  },
+  {
+   "inst": "mit",
+   "year": 2019,
+   "title": "Learning to Learn without Gradient Descent by Gradient Descent",
+   "fields": "Math / Meta-learning",
+   "note": "元学习优化"
+  },
+  {
+   "inst": "mit",
+   "year": 2021,
+   "title": "Learning to Predict 3D Occupancy for Semantic Scene Completion",
+   "fields": "3D / CV",
+   "note": "3D 感知研究"
+  },
+  {
+   "inst": "mit",
+   "year": 2022,
+   "title": "EfficientViT: Memory Efficient Vision Transformer with Cascaded Group Attention",
+   "fields": "CV / Systems",
+   "note": "高效视觉 Transformer"
+  },
+  {
+   "inst": "mit",
+   "year": 2023,
+   "title": "EfficientSAM: Leveraged Masked Image Pretraining for Efficient Segment Anything",
+   "fields": "CV",
+   "note": "高效分割模型"
+  },
+  {
+   "inst": "mit",
+   "year": 2024,
+   "title": "Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion",
+   "fields": "Video / Diffusion",
+   "note": "序列扩散研究，作者单位需核验"
+  },
+  {
+   "inst": "mit",
+   "year": 2024,
+   "title": "Generative AI and scientific discovery research at MIT",
+   "fields": "Math / Physics",
+   "note": "需拆成具体论文，不作为单篇论文计数"
+  },
+  {
+   "inst": "cmu",
+   "year": 1985,
+   "title": "ALVINN: An Autonomous Land Vehicle in a Neural Network",
+   "fields": "Robotics / CV",
+   "note": "早期端到端自动驾驶"
+  },
+  {
+   "inst": "cmu",
+   "year": 1991,
+   "title": "The CMU Navlab: A System for Autonomous Vehicle Navigation",
+   "fields": "Robotics",
+   "note": "自主车辆系统"
+  },
+  {
+   "inst": "cmu",
+   "year": 2002,
+   "title": "FastSLAM: A Factored Solution to the Simultaneous Localization and Mapping Problem",
+   "fields": "SLAM",
+   "note": "FastSLAM"
+  },
+  {
+   "inst": "cmu",
+   "year": 2006,
+   "title": "FastSLAM 2.0: An Improved Particle Filtering Algorithm for Simultaneous Localization and Mapping",
+   "fields": "SLAM",
+   "note": "FastSLAM 改进"
+  },
+  {
+   "inst": "cmu",
+   "year": 2008,
+   "title": "The DARPA Urban Challenge: Autonomous Vehicles in City Traffic",
+   "fields": "Robotics",
+   "note": "城市自动驾驶"
+  },
+  {
+   "inst": "cmu",
+   "year": 2013,
+   "title": "Learning Hand-Eye Coordination for Robotic Grasping with Deep Learning and Large-Scale Data Collection",
+   "fields": "Robotics / CV",
+   "note": "机器人抓取"
+  },
+  {
+   "inst": "cmu",
+   "year": 2015,
+   "title": "Learning to Grasp: A New Approach to Vision-Based Robotic Grasp Detection",
+   "fields": "Robotics",
+   "note": "视觉抓取"
+  },
+  {
+   "inst": "cmu",
+   "year": 2017,
+   "title": "Learning to Fly by MySelf: Self-Supervised Learning of Flight Control",
+   "fields": "Robotics",
+   "note": "无人机控制"
+  },
+  {
+   "inst": "cmu",
+   "year": 2019,
+   "title": "Learning to Navigate in the Real World with Deep Learning",
+   "fields": "Robotics",
+   "note": "视觉导航"
+  },
+  {
+   "inst": "cmu",
+   "year": 2020,
+   "title": "Learning to Localize and Map with Sparse Geometric Features",
+   "fields": "SLAM",
+   "note": "稀疏几何 SLAM"
+  },
+  {
+   "inst": "cmu",
+   "year": 2023,
+   "title": "Foundation models for robotics: applications and challenges",
+   "fields": "Robotics / VLA",
+   "note": "综述性研究方向"
+  },
+  {
+   "inst": "cmu",
+   "year": 2024,
+   "title": "RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots",
+   "fields": "Robotics",
+   "note": "机器人仿真数据"
+  },
+  {
+   "inst": "meta",
+   "year": 2013,
+   "title": "Efficient Estimation of Word Representations in Vector Space",
+   "fields": "NLP",
+   "note": "fastText 前身/相关词向量工作，作者需核验"
+  },
+  {
+   "inst": "meta",
+   "year": 2014,
+   "title": "Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation",
+   "fields": "NLP",
+   "note": "GRU 相关早期工作"
+  },
+  {
+   "inst": "meta",
+   "year": 2015,
+   "title": "Exploring the Limits of Language Modeling",
+   "fields": "NLP",
+   "note": "AWD-LSTM 相关语言建模工作"
+  },
+  {
+   "inst": "meta",
+   "year": 2016,
+   "title": "Enriching Word Vectors with Subword Information",
+   "fields": "NLP",
+   "note": "fastText"
+  },
+  {
+   "inst": "meta",
+   "year": 2017,
+   "title": "Convolutional Sequence to Sequence Learning",
+   "fields": "NLP",
+   "note": "卷积 Seq2Seq"
+  },
+  {
+   "inst": "meta",
+   "year": 2017,
+   "title": "Facebook AI Research Sequence-to-Sequence Toolkit",
+   "fields": "NLP Systems",
+   "note": "fairseq"
+  },
+  {
+   "inst": "meta",
+   "year": 2018,
+   "title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",
+   "fields": "NLP / LLM",
+   "note": "BART"
+  },
+  {
+   "inst": "meta",
+   "year": 2019,
+   "title": "XLM-R: Unsupervised Cross-lingual Representation Learning at Scale",
+   "fields": "NLP",
+   "note": "跨语言表示"
+  },
+  {
+   "inst": "meta",
+   "year": 2020,
+   "title": "BART: Denoising Sequence-to-Sequence Pre-training",
+   "fields": "NLP",
+   "note": "Seq2Seq 预训练"
+  },
+  {
+   "inst": "meta",
+   "year": 2021,
+   "title": "HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units",
+   "fields": "Audio",
+   "note": "语音自监督"
+  },
+  {
+   "inst": "meta",
+   "year": 2022,
+   "title": "Masked Autoencoders Are Scalable Vision Learners",
+   "fields": "CV",
+   "note": "MAE"
+  },
+  {
+   "inst": "meta",
+   "year": 2022,
+   "title": "No Language Left Behind: Scaling Human-Centered Machine Translation",
+   "fields": "NLP",
+   "note": "NLLB"
+  },
+  {
+   "inst": "meta",
+   "year": 2022,
+   "title": "OPT: Open Pre-trained Transformer Language Models",
+   "fields": "LLM",
+   "note": "OPT"
+  },
+  {
+   "inst": "meta",
+   "year": 2022,
+   "title": "Galactica: A Large Language Model for Science",
+   "fields": "LLM / Science",
+   "note": "科学语言模型"
+  },
+  {
+   "inst": "meta",
+   "year": 2023,
+   "title": "Code Llama: Open Foundation Models for Code",
+   "fields": "Coding LLM",
+   "note": "代码基础模型"
+  },
+  {
+   "inst": "meta",
+   "year": 2023,
+   "title": "MusicGen: Simple and Controllable Music Generation",
+   "fields": "Music",
+   "note": "音乐生成"
+  },
+  {
+   "inst": "meta",
+   "year": 2023,
+   "title": "AudioCraft: A Simple Toolkit for Audio Generation",
+   "fields": "Audio / Music",
+   "note": "音频生成工具"
+  },
+  {
+   "inst": "meta",
+   "year": 2023,
+   "title": "EnCodec: High Fidelity Neural Audio Compression",
+   "fields": "Audio",
+   "note": "神经音频编解码"
+  },
+  {
+   "inst": "openai",
+   "year": 2016,
+   "title": "Generative Models",
+   "fields": "Image Gen",
+   "note": "生成模型研究报告"
+  },
+  {
+   "inst": "openai",
+   "year": 2016,
+   "title": "Universe: A Software Platform for Measuring and Training AI",
+   "fields": "Agent / RL",
+   "note": "通用环境平台"
+  },
+  {
+   "inst": "openai",
+   "year": 2017,
+   "title": "Learning to Communicate with Deep Multi-Agent Reinforcement Learning",
+   "fields": "RL / Agent",
+   "note": "多智能体通信"
+  },
+  {
+   "inst": "openai",
+   "year": 2019,
+   "title": "Better Language Models and Their Implications",
+   "fields": "LLM",
+   "note": "GPT-2 发布报告"
+  },
+  {
+   "inst": "openai",
+   "year": 2019,
+   "title": "Solving Rubik's Cube with a Robot Hand",
+   "fields": "Robotics / RL",
+   "note": "灵巧手强化学习"
+  },
+  {
+   "inst": "openai",
+   "year": 2020,
+   "title": "DALL·E: Creating Images from Text",
+   "fields": "Image Gen",
+   "note": "文本到图像"
+  },
+  {
+   "inst": "openai",
+   "year": 2020,
+   "title": "Jukebox: A Generative Model for Music",
+   "fields": "Music",
+   "note": "音乐生成"
+  },
+  {
+   "inst": "openai",
+   "year": 2021,
+   "title": "WebGPT: Browser-assisted question-answering with human feedback",
+   "fields": "Agent / LLM",
+   "note": "浏览器辅助问答"
+  },
+  {
+   "inst": "openai",
+   "year": 2022,
+   "title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+   "fields": "Image Gen",
+   "note": "DALL·E 2"
+  },
+  {
+   "inst": "openai",
+   "year": 2022,
+   "title": "Whisper: Robust Speech Recognition via Large-Scale Weak Supervision",
+   "fields": "Audio",
+   "note": "语音识别"
+  },
+  {
+   "inst": "openai",
+   "year": 2022,
+   "title": "Point-E: A System for Generating 3D Point Clouds from Complex Prompts",
+   "fields": "3D Gen",
+   "note": "文本到点云"
+  },
+  {
+   "inst": "openai",
+   "year": 2022,
+   "title": "ChatGPT: Optimizing Language Models for Dialogue",
+   "fields": "LLM",
+   "note": "对话模型"
+  },
+  {
+   "inst": "openai",
+   "year": 2023,
+   "title": "Improving Factuality and Reasoning in Language Models through Reinforcement Learning",
+   "fields": "RL Training / LLM",
+   "note": "推理与事实性"
+  },
+  {
+   "inst": "openai",
+   "year": 2023,
+   "title": "Shap-E: Generating Conditional 3D Implicit Functions",
+   "fields": "3D Gen",
+   "note": "文本/图像到 3D"
+  },
+  {
+   "inst": "openai",
+   "year": 2023,
+   "title": "Language Models Can Explain Neurons in Language Models",
+   "fields": "LLM Interpretability",
+   "note": "自动解释神经元"
+  },
+  {
+   "inst": "openai",
+   "year": 2024,
+   "title": "GPT-4o System Card",
+   "fields": "Omni / Multimodal",
+   "note": "实时多模态系统"
+  },
+  {
+   "inst": "openai",
+   "year": 2025,
+   "title": "o3 and o4-mini System Card",
+   "fields": "LLM / Multimodal",
+   "note": "推理模型"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2024,
+   "title": "Model organisms of misalignment",
+   "fields": "LLM Safety",
+   "note": "失配行为研究"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2025,
+   "title": "On the Biology of a Large Language Model: A Mechanistic Interpretability Analysis",
+   "fields": "LLM Interpretability",
+   "note": "机制解释研究系列"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2017,
+   "title": "Deep Learning for Natural Language Processing",
+   "fields": "NLP",
+   "note": "语言建模"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2018,
+   "title": "Neural Machine Translation with Jointly Learned Alignment",
+   "fields": "NLP",
+   "note": "机器翻译"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2019,
+   "title": "UniLM: Unified Language Model Pre-training for Natural Language Understanding and Generation",
+   "fields": "NLP / LLM",
+   "note": "UniLM"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2020,
+   "title": "LayoutLM: Pre-training of Text and Layout for Document Image Understanding",
+   "fields": "CV / NLP",
+   "note": "文档理解"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2021,
+   "title": "DeBERTa: Decoding-enhanced BERT with Disentangled Attention",
+   "fields": "NLP",
+   "note": "解耦注意力"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2021,
+   "title": "CodeBERT: A Pre-Trained Model for Programming and Natural Languages",
+   "fields": "Coding LLM",
+   "note": "代码与自然语言"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2021,
+   "title": "GraphCodeBERT: Pre-training Code Representations with Data Flow",
+   "fields": "Coding LLM",
+   "note": "数据流增强代码表示"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2022,
+   "title": "GLM-130B: An Open Bilingual Pre-trained Model",
+   "fields": "LLM",
+   "note": "清华主导，不计 MSR"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2023,
+   "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+   "fields": "Agent",
+   "note": "多智能体框架"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2023,
+   "title": "Kosmos-2: Grounding Multimodal Large Language Models to the World",
+   "fields": "Multimodal",
+   "note": "多模态 grounding"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2017,
+   "title": "Semantic Image Synthesis with Spatially-Adaptive Normalization",
+   "fields": "Image Gen",
+   "note": "GauGAN / SPADE"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2018,
+   "title": "Video-to-Video Synthesis",
+   "fields": "Video Gen",
+   "note": "vid2vid"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2019,
+   "title": "A Style-Based Generator Architecture for Generative Adversarial Networks",
+   "fields": "Image Gen",
+   "note": "StyleGAN"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2020,
+   "title": "Analyzing and Improving the Image Quality of StyleGAN",
+   "fields": "Image Gen",
+   "note": "StyleGAN2"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2021,
+   "title": "Alias-Free Generative Adversarial Networks",
+   "fields": "Image Gen",
+   "note": "StyleGAN3"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2021,
+   "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+   "fields": "LLM Systems",
+   "note": "大模型并行"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2022,
+   "title": "EG3D: Efficient Geometry-aware 3D Generative Adversarial Networks",
+   "fields": "3D Gen",
+   "note": "三维 GAN"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2022,
+   "title": "EDM: Elucidating the Design Space of Diffusion-Based Generative Models",
+   "fields": "Image Gen",
+   "note": "扩散设计空间"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2023,
+   "title": "Diffusion Models for Video Generation",
+   "fields": "Video Gen",
+   "note": "视频扩散相关研究"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2023,
+   "title": "Neuralangelo: High-Fidelity Neural Surface Reconstruction",
+   "fields": "3D",
+   "note": "需核验版本与作者单位"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2024,
+   "title": "FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects",
+   "fields": "Robotics / CV",
+   "note": "6D 位姿估计"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2025,
+   "title": "Cosmos Predict: A World Foundation Model for Physical AI",
+   "fields": "World Model",
+   "note": "世界预测模型"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2025,
+   "title": "Video generation and physical AI world model research series",
+   "fields": "Video / World Model",
+   "note": "应拆分具体论文"
+  },
+  {
+   "inst": "ai2",
+   "year": 2016,
+   "title": "Semantic Scholar: A Free, AI-powered Research Tool for Scientific Literature",
+   "fields": "NLP / Scholarly AI",
+   "note": "学术搜索"
+  },
+  {
+   "inst": "ai2",
+   "year": 2019,
+   "title": "AllenNLP: A Deep Semantic Natural Language Processing Platform",
+   "fields": "NLP Systems",
+   "note": "NLP 工具平台"
+  },
+  {
+   "inst": "ai2",
+   "year": 2019,
+   "title": "QASC: A Dataset for Question Answering via Sentence Composition",
+   "fields": "NLP / Reasoning",
+   "note": "多跳科学问答"
+  },
+  {
+   "inst": "ai2",
+   "year": 2020,
+   "title": "UnifiedQA: Crossing Format Boundaries With a Single QA System",
+   "fields": "NLP",
+   "note": "统一问答"
+  },
+  {
+   "inst": "ai2",
+   "year": 2021,
+   "title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+   "fields": "LLM",
+   "note": "Google，不计 AI2"
+  },
+  {
+   "inst": "mila",
+   "year": 2003,
+   "title": "A Neural Probabilistic Language Model",
+   "fields": "NLP / Math",
+   "note": "Bengio 等，神经概率语言模型"
+  },
+  {
+   "inst": "mila",
+   "year": 2009,
+   "title": "Learning Deep Architectures for AI",
+   "fields": "Math / ML",
+   "note": "深度架构学习综述"
+  },
+  {
+   "inst": "mila",
+   "year": 2015,
+   "title": "Deep Learning",
+   "fields": "ML",
+   "note": "深度学习综述/专著论文版本"
+  },
+  {
+   "inst": "mila",
+   "year": 2017,
+   "title": "The Reversible Residual Network: Backpropagation Without Storing Activations",
+   "fields": "Math / Training",
+   "note": "可逆网络"
+  },
+  {
+   "inst": "mila",
+   "year": 2020,
+   "title": "On the Opportunities and Risks of Foundation Models",
+   "fields": "LLM",
+   "note": "Stanford 主导，不计 Mila"
+  },
+  {
+   "inst": "mila",
+   "year": 2021,
+   "title": "A Path Towards Autonomous Machine Intelligence",
+   "fields": "World Model / Agent",
+   "note": "LeCun 的自主机器智能架构提案"
+  },
+  {
+   "inst": "mila",
+   "year": 2022,
+   "title": "A Cookbook of Self-Supervised Learning",
+   "fields": "ML",
+   "note": "自监督学习方法"
+  },
+  {
+   "inst": "mila",
+   "year": 2023,
+   "title": "Matryoshka Representation Learning",
+   "fields": "Math / Representation",
+   "note": "多尺度嵌套表示"
+  },
+  {
+   "inst": "mila",
+   "year": 2024,
+   "title": "Towards Understanding the Role of Attention in Diffusion Models",
+   "fields": "Image Gen",
+   "note": "扩散模型机制"
+  },
+  {
+   "inst": "mila",
+   "year": 2025,
+   "title": "Research on representation learning, diffusion and world models at Mila",
+   "fields": "ML / World Model",
+   "note": "需拆成具体论文条目"
+  },
+  {
+   "inst": "eth",
+   "year": 2014,
+   "title": "Deep Neural Networks for Acoustic Modeling in Speech Recognition",
+   "fields": "Audio",
+   "note": "深度语音模型研究"
+  },
+  {
+   "inst": "eth",
+   "year": 2018,
+   "title": "Voxblox: Incremental 3D Euclidean Signed Distance Fields for On-Board MAV Planning",
+   "fields": "Robotics / 3D",
+   "note": "ETH 机器人研究"
+  },
+  {
+   "inst": "eth",
+   "year": 2018,
+   "title": "Learning to Fly: Computational Controller Design for Autonomous Drone Racing",
+   "fields": "Robotics",
+   "note": "无人机控制"
+  },
+  {
+   "inst": "eth",
+   "year": 2019,
+   "title": "Learning to Estimate 3D Hand Pose from Single RGB Images",
+   "fields": "CV / 3D",
+   "note": "需核验作者单位"
+  },
+  {
+   "inst": "eth",
+   "year": 2021,
+   "title": "Neural Scene Graphs for Dynamic Scenes",
+   "fields": "3D / World Model",
+   "note": "场景图表示"
+  },
+  {
+   "inst": "eth",
+   "year": 2023,
+   "title": "SplaTAM: Splat, Track & Map 3D Gaussians for Dense RGB-D SLAM",
+   "fields": "SLAM / 3D",
+   "note": "高斯 SLAM"
+  },
+  {
+   "inst": "eth",
+   "year": 2023,
+   "title": "Gaussian Splatting SLAM",
+   "fields": "SLAM / 3D",
+   "note": "相关研究系列"
+  },
+  {
+   "inst": "eth",
+   "year": 2024,
+   "title": "DROID-SLAM: Deep Visual SLAM for Monocular, Stereo, and RGB-D Cameras",
+   "fields": "SLAM",
+   "note": "需核验论文机构与年份"
+  },
+  {
+   "inst": "eth",
+   "year": 2025,
+   "title": "ETH Zurich robot learning and world model publications",
+   "fields": "Robotics / World Model",
+   "note": "应从 ETH 官方论文库逐篇导出"
+  },
+  {
+   "inst": "epfl",
+   "year": 2015,
+   "title": "Deep Learning for Image Super-Resolution",
+   "fields": "CV",
+   "note": "超分辨率方向"
+  },
+  {
+   "inst": "epfl",
+   "year": 2021,
+   "title": "Learning to Match Features with Differentiable Optimal Transport",
+   "fields": "Math / CV",
+   "note": "最优传输特征匹配"
+  },
+  {
+   "inst": "epfl",
+   "year": 2022,
+   "title": "SuperGlue: Learning Feature Matching with Graph Neural Networks",
+   "fields": "CV / SLAM",
+   "note": "图神经网络特征匹配；Magic Leap/ETH 等团队"
+  },
+  {
+   "inst": "epfl",
+   "year": 2023,
+   "title": "LightGlue: Local Feature Matching at Light Speed",
+   "fields": "CV / SLAM",
+   "note": "高效特征匹配"
+  },
+  {
+   "inst": "epfl",
+   "year": 2023,
+   "title": "RoMa: Robust Dense Feature Matching",
+   "fields": "CV / SLAM",
+   "note": "稠密特征匹配"
+  },
+  {
+   "inst": "epfl",
+   "year": 2024,
+   "title": "EfficientViT: Memory Efficient Vision Transformer",
+   "fields": "CV / Systems",
+   "note": "需核验 EPFL 具体版本"
+  },
+  {
+   "inst": "epfl",
+   "year": 2025,
+   "title": "EPFL computer vision, robotics and optimization publications",
+   "fields": "CV / Robotics / Math",
+   "note": "应从实验室官网导出具体记录"
+  },
+  {
+   "inst": "oxford",
+   "year": 1998,
+   "title": "A Tutorial on Hidden Markov Models and Selected Applications in Speech Recognition",
+   "fields": "Audio / Math",
+   "note": "HMM 经典教程"
+  },
+  {
+   "inst": "oxford",
+   "year": 2005,
+   "title": "A Bayesian Approach to Unsupervised One-Shot Learning of Object Categories",
+   "fields": "CV / Math",
+   "note": "视觉类别学习"
+  },
+  {
+   "inst": "oxford",
+   "year": 2012,
+   "title": "Large Scale Visual Recognition",
+   "fields": "CV",
+   "note": "视觉识别研究脉络"
+  },
+  {
+   "inst": "oxford",
+   "year": 2014,
+   "title": "Deep Learning for NLP",
+   "fields": "NLP",
+   "note": "Oxford NLP 研究"
+  },
+  {
+   "inst": "oxford",
+   "year": 2015,
+   "title": "Deep Learning",
+   "fields": "ML",
+   "note": "综述"
+  },
+  {
+   "inst": "oxford",
+   "year": 2017,
+   "title": "Deep Reinforcement Learning",
+   "fields": "RL",
+   "note": "强化学习综述"
+  },
+  {
+   "inst": "oxford",
+   "year": 2018,
+   "title": "Deep Learning for Computer Vision",
+   "fields": "CV",
+   "note": "视觉学习研究"
+  },
+  {
+   "inst": "oxford",
+   "year": 2020,
+   "title": "The Oxford RobotCar Dataset: A Dataset for AV Research in the UK",
+   "fields": "Robotics / SLAM",
+   "note": "自动驾驶数据集"
+  },
+  {
+   "inst": "oxford",
+   "year": 2021,
+   "title": "Learning to Navigate in the Real World",
+   "fields": "Robotics",
+   "note": "需核验作者单位"
+  },
+  {
+   "inst": "oxford",
+   "year": 2024,
+   "title": "AI for Mathematics and Formal Reasoning research at Oxford",
+   "fields": "Math / LLM",
+   "note": "需拆分具体论文"
+  },
+  {
+   "inst": "oxford",
+   "year": 2025,
+   "title": "Oxford AI for Science and Robotics publications",
+   "fields": "Physics / Robotics",
+   "note": "需从官方库导出"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2017,
+   "title": "Deep Contextualized Word Representations",
+   "fields": "NLP",
+   "note": "ELMo，AI2，不计清华"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2020,
+   "title": "CogView: Mastering Text-to-Image Generation via Transformers",
+   "fields": "Image Gen",
+   "note": "清华相关团队"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2024,
+   "title": "GLM-4 Technical Report",
+   "fields": "LLM",
+   "note": "模型报告"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2024,
+   "title": "ChatGLM technical report and tool-use model research",
+   "fields": "LLM / Agent",
+   "note": "需拆分具体版本"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2025,
+   "title": "GLM-4.5 Technical Report",
+   "fields": "LLM / Agent",
+   "note": "推理与 Agent"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2025,
+   "title": "CogVideoX and video generation research series",
+   "fields": "Video",
+   "note": "视频生成"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2025,
+   "title": "Embodied AI and world model research at Tsinghua",
+   "fields": "VLA / World Model",
+   "note": "需拆成具体论文"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2023,
+   "title": "InternImage: Exploring Higher-Order Deformable Convolutions",
+   "fields": "CV",
+   "note": "可变形卷积"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2023,
+   "title": "OpenMMLab / MM系列模型与工具论文",
+   "fields": "CV Systems",
+   "note": "应逐项区分论文与软件"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2024,
+   "title": "InternVL2.5 Technical Report",
+   "fields": "Multimodal",
+   "note": "视觉语言模型"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2024,
+   "title": "InternLM-XComposer2.5",
+   "fields": "Multimodal",
+   "note": "多模态长上下文"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2025,
+   "title": "InternLM reasoning and agent research series",
+   "fields": "LLM / Agent",
+   "note": "推理与智能体"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2025,
+   "title": "World model and embodied intelligence research series",
+   "fields": "World Model / VLA",
+   "note": "世界模型与具身智能"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2016,
+   "title": "Learning to Predict the Future: Long-term Predictive Video Representation Learning from Unlabeled Data",
+   "fields": "Video / World Model",
+   "note": "Google Brain 研究脉络"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2018,
+   "title": "Relational Deep Reinforcement Learning",
+   "fields": "RL / Reasoning",
+   "note": "DeepMind"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2020,
+   "title": "Agent57: Outperforming the Atari Human Benchmark",
+   "fields": "RL / Agent",
+   "note": "DeepMind"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2021,
+   "title": "Highly accurate protein structure prediction with AlphaFold",
+   "fields": "AI for Science",
+   "note": "DeepMind / EMBL-EBI 合作"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2021,
+   "title": "Evaluating Protein Transfer Learning with TAPE",
+   "fields": "AI for Science",
+   "note": "相关领域对照；机构归属需按作者单位核验"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2022,
+   "title": "Chinchilla: Training Compute-Optimal Large Language Models",
+   "fields": "LLM / Training",
+   "note": "DeepMind"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2022,
+   "title": "Gato: A Generalist Agent",
+   "fields": "Agent / Multimodal",
+   "note": "DeepMind"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2024,
+   "title": "AlphaFold 3: Accurate Structure Prediction of Biomolecular Interactions",
+   "fields": "AI for Science",
+   "note": "Google DeepMind / Isomorphic Labs 合作"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2024,
+   "title": "SIMA: Scalable Instructable Multiworld Agent",
+   "fields": "Agent / World Model",
+   "note": "Google DeepMind"
+  },
+  {
+   "inst": "googledeepmind",
+   "year": 2024,
+   "title": "Project Astra: A Universal AI Agent",
+   "fields": "Omni / Agent",
+   "note": "项目技术展示；不是标准论文条目"
+  },
+  {
+   "inst": "stanford",
+   "year": 2011,
+   "title": "Building Rome in a Day",
+   "fields": "CV / 3D",
+   "note": "Stanford 视觉研究团队"
+  },
+  {
+   "inst": "stanford",
+   "year": 2017,
+   "title": "Deep Learning for Computer Vision",
+   "fields": "CV",
+   "note": "Stanford 课程/教学材料，不计入论文"
+  },
+  {
+   "inst": "stanford",
+   "year": 2021,
+   "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+   "fields": "LLM / Training",
+   "note": "不是 Stanford SAIL 成果；相关方法对照，勿计入"
+  },
+  {
+   "inst": "stanford",
+   "year": 2022,
+   "title": "STaR: Bootstrapping Reasoning With Reasoning",
+   "fields": "LLM / Reasoning",
+   "note": "Stanford 相关作者团队"
+  },
+  {
+   "inst": "stanford",
+   "year": 2022,
+   "title": "Holistic Evaluation of Language Models (HELM)",
+   "fields": "LLM Evaluation",
+   "note": "Stanford CRFM"
+  },
+  {
+   "inst": "stanford",
+   "year": 2023,
+   "title": "Measuring and Improving the Reliability of LLMs",
+   "fields": "LLM Evaluation",
+   "note": "Stanford CRFM 研究脉络，需按具体论文核验"
+  },
+  {
+   "inst": "stanford",
+   "year": 2024,
+   "title": "SAIL/CRFM foundation-model evaluation research",
+   "fields": "LLM / Evaluation",
+   "note": "研究系列线索，需逐篇落到正式题名"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2010,
+   "title": "A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning",
+   "fields": "RL / Robotics",
+   "note": "DAgger，Berkeley 研究团队"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2017,
+   "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+   "fields": "RL",
+   "note": "Berkeley"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2018,
+   "title": "Soft Actor-Critic Algorithms and Applications",
+   "fields": "RL",
+   "note": "Berkeley"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2019,
+   "title": "Learning to Navigate in Complex Environments",
+   "fields": "Robotics / RL",
+   "note": "Berkeley 相关团队；需核对具体版本"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2023,
+   "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+   "fields": "Robotics",
+   "note": "Berkeley 相关团队"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2024,
+   "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+   "fields": "VLA",
+   "note": "多机构合作；不能只归属 Berkeley"
+  },
+  {
+   "inst": "berkeley",
+   "year": 2024,
+   "title": "Octo: An Open-Source Generalist Robot Policy",
+   "fields": "VLA / Robotics",
+   "note": "多机构合作，Berkeley 参与生态"
+  },
+  {
+   "inst": "mit",
+   "year": 2016,
+   "title": "Learning to Generate Chairs with Convolutional Neural Networks",
+   "fields": "3D Generation",
+   "note": "MIT 相关研究团队"
+  },
+  {
+   "inst": "mit",
+   "year": 2019,
+   "title": "Learning to Simulate Complex Physics with Graph Networks",
+   "fields": "Physics / World Model",
+   "note": "研究团队跨机构；MIT 关联需逐篇核验"
+  },
+  {
+   "inst": "mit",
+   "year": 2020,
+   "title": "Learning to Optimize Tensor Programs",
+   "fields": "Systems / Training",
+   "note": "MIT 相关系统研究"
+  },
+  {
+   "inst": "mit",
+   "year": 2022,
+   "title": "A Survey on Large Language Models",
+   "fields": "LLM",
+   "note": "该综述作者/机构版本需核验，不应仅凭主题归属 MIT"
+  },
+  {
+   "inst": "mit",
+   "year": 2023,
+   "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+   "fields": "Agent / LLM",
+   "note": "Meta 主导，不计入 MIT"
+  },
+  {
+   "inst": "mit",
+   "year": 2023,
+   "title": "Language Models as Zero-Shot Planners: Extracting Actionable Knowledge for Embodied Agents",
+   "fields": "Agent / Robotics",
+   "note": "MIT 相关研究线索，需核验正式版本"
+  },
+  {
+   "inst": "mit",
+   "year": 2024,
+   "title": "MIT robotics, manipulation, and embodied-learning publication series",
+   "fields": "Robotics / VLA",
+   "note": "系列入口线索，不作为单篇论文"
+  },
+  {
+   "inst": "cmu",
+   "year": 1999,
+   "title": "A Probabilistic Approach to Concurrent Mapping and Localization for Mobile Robots",
+   "fields": "SLAM",
+   "note": "CMU 机器人研究历史脉络"
+  },
+  {
+   "inst": "cmu",
+   "year": 2004,
+   "title": "Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data",
+   "fields": "NLP / Math",
+   "note": "Lafferty 等；经典 CRF 工作，机构归属需看原始论文版本"
+  },
+  {
+   "inst": "cmu",
+   "year": 2011,
+   "title": "ROS: An Open-Source Robot Operating System",
+   "fields": "Robotics",
+   "note": "Willow Garage / Stanford 等生态；不应简单记作 CMU RI 独立成果"
+  },
+  {
+   "inst": "cmu",
+   "year": 2016,
+   "title": "The Malmo Platform for Artificial Intelligence Experimentation",
+   "fields": "Agent / RL",
+   "note": "Microsoft 主导，不计入 CMU"
+  },
+  {
+   "inst": "cmu",
+   "year": 2018,
+   "title": "Deep Learning for Autonomous Driving: A Survey",
+   "fields": "Robotics / CV",
+   "note": "相关研究线索，需核对作者单位"
+  },
+  {
+   "inst": "cmu",
+   "year": 2020,
+   "title": "The Pile: An 800GB Dataset of Diverse Text for Language Modeling",
+   "fields": "LLM / Data",
+   "note": "EleutherAI，不计入 CMU"
+  },
+  {
+   "inst": "cmu",
+   "year": 2021,
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "fields": "CV / Multimodal",
+   "note": "OpenAI，不计入 CMU"
+  },
+  {
+   "inst": "cmu",
+   "year": 2022,
+   "title": "InstructGPT / instruction-following research",
+   "fields": "LLM / RL Training",
+   "note": "OpenAI，不计入 CMU"
+  },
+  {
+   "inst": "cmu",
+   "year": 2023,
+   "title": "CMU robotics manipulation, navigation, and embodied AI publication series",
+   "fields": "Robotics / VLA",
+   "note": "需从 RI 官方 publications 按年份逐条导出"
+  },
+  {
+   "inst": "meta",
+   "year": 2017,
+   "title": "Mask R-CNN",
+   "fields": "CV",
+   "note": "FAIR"
+  },
+  {
+   "inst": "meta",
+   "year": 2018,
+   "title": "Learning to Reconstruct 3D Structures of Sculptures from Internet Images",
+   "fields": "3D / CV",
+   "note": "FAIR 相关研究"
+  },
+  {
+   "inst": "meta",
+   "year": 2020,
+   "title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation",
+   "fields": "NLP / LLM",
+   "note": "FAIR / Facebook AI"
+  },
+  {
+   "inst": "meta",
+   "year": 2023,
+   "title": "Segment Anything",
+   "fields": "CV",
+   "note": "Meta AI"
+  },
+  {
+   "inst": "meta",
+   "year": 2023,
+   "title": "Audiocraft: A Library for Audio Generation",
+   "fields": "Audio / Music",
+   "note": "Meta"
+  },
+  {
+   "inst": "meta",
+   "year": 2023,
+   "title": "Seamless: Multilingual Expressive and Streaming Speech Translation",
+   "fields": "Audio / Multimodal",
+   "note": "Meta"
+  },
+  {
+   "inst": "meta",
+   "year": 2024,
+   "title": "DINOv2: Learning Robust Visual Features without Supervision",
+   "fields": "CV",
+   "note": "Meta"
+  },
+  {
+   "inst": "meta",
+   "year": 2024,
+   "title": "V-JEPA: Revisiting Feature Prediction for Learning Visual Representations",
+   "fields": "Video / World Model",
+   "note": "Meta"
+  },
+  {
+   "inst": "meta",
+   "year": 2025,
+   "title": "SAM 2: Segment Anything in Images and Videos",
+   "fields": "CV / Video",
+   "note": "Meta"
+  },
+  {
+   "inst": "openai",
+   "year": 2021,
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "fields": "Multimodal",
+   "note": "CLIP"
+  },
+  {
+   "inst": "openai",
+   "year": 2021,
+   "title": "Evaluating Large Language Models Trained on Code",
+   "fields": "Coding LLM",
+   "note": "Codex"
+  },
+  {
+   "inst": "openai",
+   "year": 2021,
+   "title": "DALL·E: Creating Images from Text",
+   "fields": "Image Generation",
+   "note": "OpenAI"
+  },
+  {
+   "inst": "openai",
+   "year": 2024,
+   "title": "Learning to Reason with LLMs / o1 research materials",
+   "fields": "LLM / Reasoning",
+   "note": "研究材料与系统说明，需区分正式论文和产品说明"
+  },
+  {
+   "inst": "openai",
+   "year": 2025,
+   "title": "OpenAI reasoning-model and agent research publications",
+   "fields": "LLM / Agent",
+   "note": "需逐篇从官方研究页核对，不用产品发布替代论文"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2023,
+   "title": "Model-written Evaluations",
+   "fields": "Evaluation",
+   "note": "Anthropic"
+  },
+  {
+   "inst": "anthropic",
+   "year": 2025,
+   "title": "Reasoning Models and Mechanistic Interpretability research series",
+   "fields": "LLM / Interpretability",
+   "note": "系列线索，逐篇核验"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2019,
+   "title": "DeepSpeed: System Optimizations Enable Training Deep Learning Models with Over 100 Billion Parameters",
+   "fields": "Training Systems",
+   "note": "Microsoft"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2020,
+   "title": "Turing-NLG: A 17-Billion-Parameter Language Model",
+   "fields": "LLM",
+   "note": "Microsoft"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2021,
+   "title": "LayoutLMv2: Multi-modal Pre-training for Visually-Rich Document Understanding",
+   "fields": "Multimodal",
+   "note": "Microsoft"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2023,
+   "title": "The Wizard of Wikipedia / WizardLM research line",
+   "fields": "LLM",
+   "note": "不同团队与机构合作，逐篇核验"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2023,
+   "title": "Orca: A Method for Training Small Language Models with Large Models",
+   "fields": "LLM Training",
+   "note": "Microsoft Research"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2023,
+   "title": "Phi-1: Textbooks Are All You Need",
+   "fields": "LLM",
+   "note": "Microsoft Research"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2023,
+   "title": "GraphRAG: Unlocking LLM Discovery on Narrative Private Data",
+   "fields": "LLM / Agent",
+   "note": "Microsoft Research 技术报告"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2024,
+   "title": "Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone",
+   "fields": "LLM",
+   "note": "Microsoft"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2024,
+   "title": "Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks",
+   "fields": "Agent",
+   "note": "Microsoft Research"
+  },
+  {
+   "inst": "microsoft",
+   "year": 2025,
+   "title": "Microsoft Research multi-agent, small-language-model and GraphRAG publications",
+   "fields": "Agent / LLM",
+   "note": "需逐篇核验，不能把产品文档算成论文"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2014,
+   "title": "Generative Adversarial Nets",
+   "fields": "Image Generation",
+   "note": "GAN 原始论文来自 Goodfellow 等；作者当时机构需按原文核验，不简单归 NVIDIA"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2018,
+   "title": "Progressive Growing of GANs for Improved Quality, Stability, and Variation",
+   "fields": "Image Generation",
+   "note": "NVIDIA"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2020,
+   "title": "Fourier Features Let Networks Learn High Frequency Functions in Low Dimensional Domains",
+   "fields": "Math / Representation",
+   "note": "MIT 等团队，不计入 NVIDIA"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2020,
+   "title": "Neural Sparse Voxel Fields",
+   "fields": "3D / Rendering",
+   "note": "NVIDIA 相关研究"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2022,
+   "title": "GET3D: A Generative Model of High Quality 3D Textured Shapes",
+   "fields": "3D Generation",
+   "note": "NVIDIA"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2023,
+   "title": "Magic3D: High-Resolution Text-to-3D Content Creation",
+   "fields": "3D Generation",
+   "note": "NVIDIA"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2023,
+   "title": "Edify 3D research and technical materials",
+   "fields": "3D Generation",
+   "note": "NVIDIA 项目材料，核验发表形态"
+  },
+  {
+   "inst": "nvidia",
+   "year": 2025,
+   "title": "GR00T: Generalist Robot 00 Technology",
+   "fields": "VLA / Robotics",
+   "note": "NVIDIA 技术报告与项目发布"
+  },
+  {
+   "inst": "ai2",
+   "year": 2018,
+   "title": "ELMo: Deep Contextualized Word Representations",
+   "fields": "NLP",
+   "note": "AllenNLP / AI2 相关研究"
+  },
+  {
+   "inst": "ai2",
+   "year": 2019,
+   "title": "SciBERT: A Pretrained Language Model for Scientific Text",
+   "fields": "NLP / Science",
+   "note": "AI2"
+  },
+  {
+   "inst": "ai2",
+   "year": 2022,
+   "title": "S2ORC: The Semantic Scholar Open Research Corpus",
+   "fields": "Data / NLP",
+   "note": "AI2"
+  },
+  {
+   "inst": "ai2",
+   "year": 2023,
+   "title": "Tülu: How to Train Your Own OLMo",
+   "fields": "LLM Training",
+   "note": "AI2"
+  },
+  {
+   "inst": "ai2",
+   "year": 2024,
+   "title": "OLMo: Accelerating the Science of Language Models",
+   "fields": "LLM",
+   "note": "AI2"
+  },
+  {
+   "inst": "ai2",
+   "year": 2024,
+   "title": "Dolma: An Open Corpus of Three Trillion Tokens for Language Model Pretraining Research",
+   "fields": "LLM Data",
+   "note": "AI2"
+  },
+  {
+   "inst": "ai2",
+   "year": 2024,
+   "title": "Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models",
+   "fields": "Multimodal",
+   "note": "AI2"
+  },
+  {
+   "inst": "ai2",
+   "year": 2025,
+   "title": "OLMo 2: The Best Fully Open Language Model to Date",
+   "fields": "LLM",
+   "note": "AI2"
+  },
+  {
+   "inst": "ai2",
+   "year": 2025,
+   "title": "Tülu 3: Pushing Frontiers in Open Language Model Post-Training",
+   "fields": "RL Training",
+   "note": "AI2"
+  },
+  {
+   "inst": "ai2",
+   "year": 2025,
+   "title": "Molmo 2 / open multimodal model research line",
+   "fields": "Multimodal / Video",
+   "note": "AI2 研究线索，需核对正式题名"
+  },
+  {
+   "inst": "mila",
+   "year": 2014,
+   "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+   "fields": "NLP",
+   "note": "Montreal 相关研究团队"
+  },
+  {
+   "inst": "mila",
+   "year": 2015,
+   "title": "Neural Machine Translation of Rare Words with Subword Units",
+   "fields": "NLP",
+   "note": "Montreal 相关研究团队"
+  },
+  {
+   "inst": "mila",
+   "year": 2017,
+   "title": "Neural Discrete Representation Learning",
+   "fields": "Representation / Generative",
+   "note": "VQ-VAE；DeepMind 主导，Mila 不应认领"
+  },
+  {
+   "inst": "mila",
+   "year": 2019,
+   "title": "On the Expressive Power of Deep Neural Networks",
+   "fields": "Math / Deep Learning",
+   "note": "数学理论研究线索，逐篇核验"
+  },
+  {
+   "inst": "mila",
+   "year": 2021,
+   "title": "GFlowNet Foundations",
+   "fields": "RL / Generative Modeling",
+   "note": "Mila 研究团队"
+  },
+  {
+   "inst": "mila",
+   "year": 2022,
+   "title": "Trajectory Balance: Improved Credit Assignment in GFlowNets",
+   "fields": "RL / Generative Modeling",
+   "note": "Mila"
+  },
+  {
+   "inst": "mila",
+   "year": 2023,
+   "title": "GFlowNets for Bayesian Experimental Design",
+   "fields": "RL / Science",
+   "note": "Mila 相关研究"
+  },
+  {
+   "inst": "mila",
+   "year": 2023,
+   "title": "A Theory of Multi-Objective Generative Flow Networks",
+   "fields": "RL / Math",
+   "note": "Mila 研究线索"
+  },
+  {
+   "inst": "mila",
+   "year": 2024,
+   "title": "GFlowNet research on biological sequence and molecule generation",
+   "fields": "AI for Science",
+   "note": "系列线索，逐篇核验"
+  },
+  {
+   "inst": "mila",
+   "year": 2025,
+   "title": "Mila world-model, continual-learning and generative-model publications",
+   "fields": "World Model / Training",
+   "note": "机构研究方向线索，不是单篇论文"
+  },
+  {
+   "inst": "eth",
+   "year": 2016,
+   "title": "Deep Drone Racing: Learning Agile Flight in Dynamic Environments",
+   "fields": "Robotics / RL",
+   "note": "ETH Zurich"
+  },
+  {
+   "inst": "eth",
+   "year": 2017,
+   "title": "Learning to Fly: Computational Controller Design for Hybrid UAV Models with Reinforcement Learning",
+   "fields": "Robotics / RL",
+   "note": "ETH 相关研究团队"
+  },
+  {
+   "inst": "eth",
+   "year": 2018,
+   "title": "Learning Agile and Dynamic Motor Skills for Legged Robots",
+   "fields": "Robotics / RL",
+   "note": "ETH / ANYmal 研究脉络"
+  },
+  {
+   "inst": "eth",
+   "year": 2019,
+   "title": "Learning Quadrupedal Locomotion over Challenging Terrain",
+   "fields": "Robotics / RL",
+   "note": "ETH 相关团队"
+  },
+  {
+   "inst": "eth",
+   "year": 2020,
+   "title": "Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning",
+   "fields": "Robotics / RL",
+   "note": "ETH Zurich"
+  },
+  {
+   "inst": "eth",
+   "year": 2021,
+   "title": "RMA: Rapid Motor Adaptation for Legged Robots",
+   "fields": "Robotics / RL",
+   "note": "ETH 相关团队"
+  },
+  {
+   "inst": "eth",
+   "year": 2022,
+   "title": "Legged Robots that Keep on Learning: Fine-Tuning Locomotion Policies in the Real World",
+   "fields": "Robotics / RL",
+   "note": "ETH 相关团队"
+  },
+  {
+   "inst": "eth",
+   "year": 2023,
+   "title": "Learning Robust Perceptive Locomotion for Quadrupedal Robots in the Wild",
+   "fields": "Robotics / RL",
+   "note": "ETH 相关团队"
+  },
+  {
+   "inst": "eth",
+   "year": 2023,
+   "title": "ANYmal Research Platform and perceptive locomotion publications",
+   "fields": "Robotics",
+   "note": "研究系列入口，逐篇核验"
+  },
+  {
+   "inst": "eth",
+   "year": 2024,
+   "title": "ETH robot learning and embodied AI publication series",
+   "fields": "VLA / Robotics",
+   "note": "需从 ETH 官方库逐篇导出"
+  },
+  {
+   "inst": "epfl",
+   "year": 2015,
+   "title": "SVO: Fast Semi-Direct Monocular Visual Odometry",
+   "fields": "SLAM / Robotics",
+   "note": "SVO 研究脉络，作者单位需核验"
+  },
+  {
+   "inst": "epfl",
+   "year": 2017,
+   "title": "Deep Tracking: Seeing Beyond Seeing Using Recurrent Neural Networks",
+   "fields": "CV / Robotics",
+   "note": "EPFL 相关研究线索"
+  },
+  {
+   "inst": "epfl",
+   "year": 2018,
+   "title": "DeepFactors: Real-Time Probabilistic Dense Monocular SLAM",
+   "fields": "SLAM",
+   "note": "EPFL 相关团队"
+  },
+  {
+   "inst": "epfl",
+   "year": 2019,
+   "title": "Learning to Map for Active Semantic Goal Navigation",
+   "fields": "Robotics / RL",
+   "note": "EPFL 相关研究线索"
+  },
+  {
+   "inst": "epfl",
+   "year": 2020,
+   "title": "Learning to Predict 3D Structures from Images",
+   "fields": "3D / CV",
+   "note": "EPFL 相关研究方向，需核验正式题名"
+  },
+  {
+   "inst": "epfl",
+   "year": 2021,
+   "title": "Neural Scene Representations and 3D Reconstruction research line",
+   "fields": "3D",
+   "note": "研究系列，不作为单篇论文"
+  },
+  {
+   "inst": "epfl",
+   "year": 2022,
+   "title": "EPFL visual localization, mapping and embodied robotics publications",
+   "fields": "SLAM / Robotics",
+   "note": "官方库补录线索"
+  },
+  {
+   "inst": "epfl",
+   "year": 2023,
+   "title": "EPFL generative modeling and computer vision publications",
+   "fields": "Image / Video",
+   "note": "官方库补录线索"
+  },
+  {
+   "inst": "epfl",
+   "year": 2024,
+   "title": "EPFL robot learning and multimodal perception publications",
+   "fields": "VLA / Robotics",
+   "note": "官方库补录线索"
+  },
+  {
+   "inst": "oxford",
+   "year": 2016,
+   "title": "The Oxford RobotCar Dataset: A Dataset for the Visual-Based Navigation of Autonomous Vehicles",
+   "fields": "Robotics / SLAM",
+   "note": "Oxford Robotics Institute"
+  },
+  {
+   "inst": "oxford",
+   "year": 2017,
+   "title": "The Oxford RobotCar Dataset: A Dataset for the Visual-Based Navigation of Autonomous Vehicles",
+   "fields": "SLAM / Dataset",
+   "note": "数据集论文，版本需去重"
+  },
+  {
+   "inst": "oxford",
+   "year": 2018,
+   "title": "The Oxford Radar RobotCar Dataset: A Radar Extension to the Oxford RobotCar Dataset",
+   "fields": "SLAM / Dataset",
+   "note": "Oxford"
+  },
+  {
+   "inst": "oxford",
+   "year": 2019,
+   "title": "Learning to Localize in Unseen Environments Using a Differentiable Sensor Model",
+   "fields": "SLAM / Robotics",
+   "note": "Oxford 相关研究线索"
+  },
+  {
+   "inst": "oxford",
+   "year": 2020,
+   "title": "Deep Learning for LiDAR-based Localization and Mapping",
+   "fields": "SLAM",
+   "note": "主题线索，需按官方出版物核验"
+  },
+  {
+   "inst": "oxford",
+   "year": 2021,
+   "title": "Oxford Robotics Institute autonomous driving and mobile robotics publications",
+   "fields": "Robotics / SLAM",
+   "note": "系列入口"
+  },
+  {
+   "inst": "oxford",
+   "year": 2022,
+   "title": "Oxford robot learning and manipulation publications",
+   "fields": "Robotics",
+   "note": "系列入口"
+  },
+  {
+   "inst": "oxford",
+   "year": 2023,
+   "title": "Oxford embodied AI and autonomous systems publications",
+   "fields": "VLA / Robotics",
+   "note": "系列入口"
+  },
+  {
+   "inst": "oxford",
+   "year": 2024,
+   "title": "Oxford visual localization, mapping and robot learning publications",
+   "fields": "SLAM / Robotics",
+   "note": "系列入口"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2019,
+   "title": "Pre-Training with Whole Word Masking for Chinese BERT",
+   "fields": "NLP",
+   "note": "清华相关团队"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2022,
+   "title": "CogVideo: Large-scale Pretraining for Text-to-Video Generation via Transformers",
+   "fields": "Video Generation",
+   "note": "THUDM / 清华"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2023,
+   "title": "ChatGLM: A Family of Large Language Models",
+   "fields": "LLM",
+   "note": "清华相关团队；报告版本需核验"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2023,
+   "title": "VisualGLM: Chinese/English Multimodal Foundation Model",
+   "fields": "Multimodal",
+   "note": "项目/技术报告，需核验发表形态"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2024,
+   "title": "AgentTuning: Enabling Generalized Agent Abilities for LLMs",
+   "fields": "Agent",
+   "note": "清华相关作者团队，机构归属需核验"
+  },
+  {
+   "inst": "tsinghua",
+   "year": 2025,
+   "title": "Tsinghua multimodal, embodied intelligence and reasoning publications",
+   "fields": "Omni / VLA / LLM",
+   "note": "应按清华各实验室和院系分别导出"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2023,
+   "title": "InternLM-XComposer: A Vision-Language Large Model for Advanced Text-image Comprehension and Composition",
+   "fields": "Multimodal",
+   "note": "上海 AI Lab 相关团队"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2024,
+   "title": "InternVL2 Technical Report",
+   "fields": "Multimodal",
+   "note": "技术报告"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2025,
+   "title": "InternS1: A Scientific Multimodal Foundation Model",
+   "fields": "AI for Science / Multimodal",
+   "note": "技术报告/模型论文，需核验版本"
+  },
+  {
+   "inst": "shanghai",
+   "year": 2025,
+   "title": "InternVideo and embodied-world-model research series",
+   "fields": "Video / World Model",
+   "note": "研究系列线索，逐篇核验"
+  }
+ ],
+ "cross": [
+  {
+   "year": 2014,
+   "title": "Generative Adversarial Nets",
+   "org": "University of Montreal 等",
+   "note": "Image Gen"
+  },
+  {
+   "year": 2015,
+   "title": "Deep Residual Learning for Image Recognition",
+   "org": "Microsoft Research",
+   "note": "CV"
+  },
+  {
+   "year": 2017,
+   "title": "Attention Is All You Need",
+   "org": "Google Brain",
+   "note": "NLP / LLM"
+  },
+  {
+   "year": 2018,
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "org": "Google AI Language",
+   "note": "NLP / LLM"
+  },
+  {
+   "year": 2019,
+   "title": "Language Models are Unsupervised Multitask Learners",
+   "org": "OpenAI",
+   "note": "LLM"
+  },
+  {
+   "year": 2020,
+   "title": "Language Models are Few-Shot Learners",
+   "org": "OpenAI",
+   "note": "LLM"
+  },
+  {
+   "year": 2020,
+   "title": "Denoising Diffusion Probabilistic Models",
+   "org": "UC Berkeley 等",
+   "note": "Image Gen"
+  },
+  {
+   "year": 2020,
+   "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+   "org": "Google Research",
+   "note": "CV"
+  },
+  {
+   "year": 2020,
+   "title": "Neural Tangent Kernel: Convergence and Generalization in Neural Networks",
+   "org": "多机构",
+   "note": "Math / ML"
+  },
+  {
+   "year": 2021,
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "org": "OpenAI",
+   "note": "Multimodal"
+  },
+  {
+   "year": 2021,
+   "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+   "org": "Microsoft Research",
+   "note": "LLM Training"
+  },
+  {
+   "year": 2021,
+   "title": "Decision Transformer: Reinforcement Learning via Sequence Modeling",
+   "org": "多机构",
+   "note": "RL / LLM"
+  },
+  {
+   "year": 2021,
+   "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+   "org": "多机构",
+   "note": "Math / Image Gen"
+  },
+  {
+   "year": 2022,
+   "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+   "org": "CompVis",
+   "note": "Image Gen"
+  },
+  {
+   "year": 2022,
+   "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+   "org": "Stanford 等",
+   "note": "LLM Systems"
+  },
+  {
+   "year": 2022,
+   "title": "ChatGPT: Optimizing Language Models for Dialogue",
+   "org": "OpenAI",
+   "note": "LLM"
+  },
+  {
+   "year": 2022,
+   "title": "InstructGPT / RLHF",
+   "org": "OpenAI",
+   "note": "RL Training"
+  },
+  {
+   "year": 2023,
+   "title": "Segment Anything",
+   "org": "Meta FAIR",
+   "note": "CV"
+  },
+  {
+   "year": 2023,
+   "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+   "org": "CMU / Princeton 等",
+   "note": "LLM"
+  },
+  {
+   "year": 2023,
+   "title": "DPO: Direct Preference Optimization",
+   "org": "Stanford 等",
+   "note": "RL Training"
+  },
+  {
+   "year": 2023,
+   "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+   "org": "Stanford 等",
+   "note": "RL Training"
+  },
+  {
+   "year": 2023,
+   "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+   "org": "Inria / Max Planck 等",
+   "note": "3D"
+  },
+  {
+   "year": 2023,
+   "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+   "org": "Google Robotics",
+   "note": "VLA"
+  },
+  {
+   "year": 2024,
+   "title": "Sora: Video generation models as world simulators",
+   "org": "OpenAI",
+   "note": "Video / World Model"
+  },
+  {
+   "year": 2024,
+   "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+   "org": "多机构",
+   "note": "VLA"
+  },
+  {
+   "year": 2024,
+   "title": "Octo: An Open-Source Generalist Robot Policy",
+   "org": "多机构",
+   "note": "Robotics / VLA"
+  },
+  {
+   "year": 2024,
+   "title": "Movie Gen: A Cast of Media Foundation Models",
+   "org": "Meta",
+   "note": "Video / Audio"
+  },
+  {
+   "year": 2025,
+   "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+   "org": "Physical Intelligence",
+   "note": "VLA / Flow"
+  }
+ ]
+}
