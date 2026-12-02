@@ -10,6 +10,7 @@ const routes = [
   ["org", "#/org/googledeepmind", "Google DeepMind", 60],
   ["paper", "#/paper/googledeepmind-0001", "Bayesian Optimization", 0],
   ["search", "#/search?q=transformer", "检索", 60],
+  ["report", "#/report", "全文报告", 0],
 ];
 const browser = await puppeteer.launch({
   executablePath: "/snap/bin/chromium", headless: true,
@@ -36,6 +37,16 @@ for (const [name, route, want, minRows] of routes) {
   if (ok) pass++; else fail++;
   console.log(`${ok ? "PASS" : "FAIL"} ${name}  h1="${info.h1.slice(0, 50)}" rows=${info.rows} sw/cw=${info.sw}/${info.cw}`);
 }
+// TOC anchors on the report page (last route visited)
+const toc = await page.evaluate(() => {
+  const links = [...document.querySelectorAll(".toc a")];
+  return { n: links.length,
+           anchored: links.filter((a) => /^survey\.html#ch-\d+$/.test(a.getAttribute("href"))).length };
+});
+const tok = toc.n >= 14 && toc.anchored === toc.n;
+if (tok) pass++; else fail++;
+console.log(`${tok ? "PASS" : "FAIL"} report TOC ${toc.anchored}/${toc.n} anchored chapter links`);
+
 console.log(`\n${pass} PASS, ${fail} FAIL, ${problems.length} problems`);
 if (problems.length) [...new Set(problems)].slice(0, 10).forEach((x) => console.log("  " + x));
 await browser.close();
