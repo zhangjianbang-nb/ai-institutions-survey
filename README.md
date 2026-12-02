@@ -2,11 +2,27 @@
 
 17 家研究机构 · 按机构分类 · 按时间排序 · 19 个领域标签
 
-- 在线阅读：`index.html` → `survey.html`
-- PDF：`survey.pdf`（185 页，A4，中文宋体嵌入）
-- Markdown 源文：`survey.md`
-- 数据：`data/papers.json`（3198 条，含机构、年份、领域标签、来源、arXiv ID）
+- 在线阅读（站点根 URL）：`index.html` —— hash 路由阅读器，机构 / 领域 / 年代 / 单篇都有自己的 URL
+- 全文报告：`survey.html`（HTML）· `survey.pdf`（185 页）· `survey.md`（Markdown 源文）
+- 原落地页：`landing.html`
+- 数据：`data/papers.json`（3198 条，含机构、年份、领域标签、来源、arXiv ID）+ `data/data.js`（阅读器数据）
 - 生成脚本：`scripts/`
+
+## 阅读器路由
+
+| 路由 | 内容 |
+|---|---|
+| `#/home` | 总览：统计、三层数据、17 机构、19 领域、年代分布 |
+| `#/orgs` | 机构总览 |
+| `#/org/<slug>` | 机构页：介绍 + 按年代分组的论文年表（如 `#/org/googledeepmind`） |
+| `#/topics` | 领域总览 |
+| `#/topic/<field>` | 领域页（如 `#/topic/llm`） |
+| `#/decade/<year>` | 年代页（如 `#/decade/2020`） |
+| `#/search` | 检索：关键词 + 机构/领域/年代/来源筛选（`#/search?q=transformer`） |
+| `#/paper/<id>` | 单篇条目页（如 `#/paper/googledeepmind-0001`） |
+| `#/timeline` | 学科时间线（前史 1843–1949 + 五个阶段） |
+| `#/method` | 方法与口径 |
+| `#/report` | 全文报告入口（survey.html / pdf / md / landing.html） |
 
 ## 收录机构
 
@@ -34,7 +50,10 @@ arXiv 不提供机构字段，作者检索的归属依据是“该作者的已�
 python3 scripts/build_dataset.py     # 合并种子 + 里程碑 + arXiv 实采 → data/papers.json
 python3 scripts/build_report.py      # → report/survey.md + report/survey.html
 python3 scripts/toc_pages.py         # 首轮渲染后回填目录页码
-python3 scripts/build_site.py        # → site/index.html
+python3 scripts/build_site.py        # → site/index.html（原落地页）
+python3 scripts/build_reader.py      # → site/index.html + site/data/data.js（阅读器）
+python3 scripts/verify_reader.py     # 31 项数据断言
+node scripts/shot_reader.mjs http://127.0.0.1:8901 shots   # 19 项视觉/交互断言
 ```
 
 PDF 渲染：
