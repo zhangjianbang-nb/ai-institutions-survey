@@ -1,12 +1,28 @@
 # 全球研究机构人工智能论文调研（1800—2027）
 
-17 家研究机构 · 按机构分类 · 按时间排序 · 19 个领域标签
+线上站点：**https://zhangjianbang-nb.github.io/ai-institutions-survey/**
 
-- 在线阅读（站点根 URL）：`index.html` —— hash 路由阅读器，机构 / 领域 / 年代 / 单篇都有自己的 URL
-- 全文报告：`survey.html`（HTML）· `survey.pdf`（185 页）· `survey.md`（Markdown 源文）
-- 原落地页：`landing.html`
+17 家研究机构 · 3198 篇论文/技术报告 · 19 个领域标签 · 185 页 PDF
+
+- 在线阅读：**https://zhangjianbang-nb.github.io/ai-institutions-survey/**（hash 路由阅读器，机构 / 领域 / 年代 / 单篇都有自己的 URL）
+- 全文报告：**https://zhangjianbang-nb.github.io/ai-institutions-survey/survey.html**（HTML）· [survey.pdf](https://zhangjianbang-nb.github.io/ai-institutions-survey/survey.pdf)（185 页）· [survey.md](https://zhangjianbang-nb.github.io/ai-institutions-survey/survey.md)（Markdown 源文）
+- 原落地页：https://zhangjianbang-nb.github.io/ai-institutions-survey/landing.html
 - 数据：`data/papers.json`（3198 条，含机构、年份、领域标签、来源、arXiv ID）+ `data/data.js`（阅读器数据）
 - 生成脚本：`scripts/`
+
+## 在线阅读地址
+
+在线（GitHub Pages）：
+
+- 总览：https://zhangjianbang-nb.github.io/ai-institutions-survey/
+- 机构页：https://zhangjianbang-nb.github.io/ai-institutions-survey/#/org/googledeepmind
+- 单篇条目：https://zhangjianbang-nb.github.io/ai-institutions-survey/#/paper/googledeepmind-0001
+- 检索：https://zhangjianbang-nb.github.io/ai-institutions-survey/#/search?q=transformer
+- 时间线：https://zhangjianbang-nb.github.io/ai-institutions-survey/#/timeline
+- 全文报告：https://zhangjianbang-nb.github.io/ai-institutions-survey/#/report
+
+本地离线：下载仓库 zip 解压后直接双击 `index.html` 即可（`data/data.js` 需与 `index.html` 同目录保留），
+`file://` 协议同样可用，内容与在线版一致。
 
 ## 阅读器路由
 
