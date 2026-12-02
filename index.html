@@ -457,7 +457,7 @@ function renderReport(){
   var html=crumbs([["总览","#/home"],["全文报告",""]])
     +'<div class="pagehead"><h1>全文报告</h1><div class="sub">185 页 · A4 · 中文宋体嵌入 · 含逐条来源与附录</div></div>'
     +'<div class="btns"><a class="btn primary" href="survey.html">在线阅读（HTML）</a><a class="btn" href="survey.pdf">下载 PDF（185 页）</a><a class="btn" href="survey.md">Markdown 源文</a><a class="btn" href="landing.html">原落地页</a></div>'
-    +'<div class="toc"><b>报告目录</b><ol>'+chapters.map(function(c){return '<li><a href="survey.html">'+esc(c)+'</a></li>'}).join("")+'</ol></div>';
+    +'<div class="toc"><b>报告目录</b><ol>'+chapters.map(function(c,i){return '<li><a href="survey.html#ch-'+i+'">'+esc(c)+'</a></li>'}).join("")+'</ol></div>';
   document.getElementById("view").innerHTML=html;
 }
 function route(){

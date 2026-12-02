@@ -21,7 +21,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 <p>调研截止：2026-12-02　｜　收录论文：<strong>3198 篇</strong>　｜　机构：<strong>17 家</strong>　｜　正文覆盖：<strong>前史 1843–1949 / 论文 1943–2026 / 展望 2027</strong></p>
 <blockquote>本报告是“代表性目录 + 机构年表”，不是“全量穷尽”。口径、来源与局限见第 0 章；每篇论文均标注来源（种子目录 / 人工核验 / arXiv 作者检索），便于复核。</blockquote>
 <hr/>
-<h2>摘要</h2>
+<h2 id="ch-0">摘要</h2>
 <p>本报告以“代表性目录”口径收录 <strong>3198 篇</strong>论文/技术报告，覆盖 <strong>17 家机构</strong>、<strong>1943–2026 年</strong>。按机构计，规模前五为：Google DeepMind（237）、斯坦福大学 AI Lab（213）、Meta FAIR（202）、UC Berkeley BAIR（197）、Microsoft Research（197）；按领域计，前五为：大语言模型（652）、计算机视觉（576）、数学（516）、语言建模（420）、机器人（364）；按年代计，峰值出现在 2020s（2392）、2010s（732）、2000s（42）。</p>
 <p>三条观察：</p>
 <ol>
@@ -30,7 +30,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 <li><strong>领域重心从“识别”转向“生成 + 行动”</strong>：CV 仍是最大标签，但 LLM、多模态、VLA、世界模型的增速最快；SLAM 作为传统领域仍在机器人卷中保持稳定产出。</li>
 </ol>
 <hr/>
-<h2>目录</h2>
+<h2 id="ch-1">目录</h2>
 <table><thead><tr><th>章节</th><th>页码</th></tr></thead><tbody>
 <tr><td>0. 方法与口径</td><td>第 2 页</td></tr>
 <tr><td>1. 前史（1800–1949）</td><td>第 3 页</td></tr>
@@ -48,7 +48,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 <tr><td>附录 D：种子目录中的跨机构条目</td><td>第 184 页</td></tr>
 </tbody></table>
 <hr/>
-<h2>0. 方法与口径</h2>
+<h2 id="ch-2">0. 方法与口径</h2>
 <h3>0.1 为什么不是“所有论文”</h3>
 <p>“1800—2027 年、17 家机构、所有 AI 论文”在物理上不可穷尽：仅 Google DeepMind 一家，OpenAlex 收录的 works 就以十万计；机构边界（合并、更名、联合任命、实习/访问）本身也在变化。本报告因此采用<strong>可复核的代表性目录</strong>口径：</p>
 <ol>
@@ -74,7 +74,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 </tbody></table>
 <blockquote>可信度排序：人工核验 ≈ arXiv 元数据 &gt; 种子目录。种子目录中无法核实的条目已在附录 A 标注；arXiv 补编的标题、年份、ID 均可回溯。</blockquote>
 <hr/>
-<h2>1. 前史（1800–1949）</h2>
+<h2 id="ch-3">1. 前史（1800–1949）</h2>
 <p>人工智能不是 1956 年突然出现的。它的思想前史由四条线汇成：<strong>形式逻辑</strong>（Boole、Frege、Hilbert、Gödel）、<strong>可计算性</strong>（Babbage、Lovelace、Turing）、<strong>信息与控制</strong>（Shannon、Wiener）、<strong>神经与心智</strong>（McCulloch–Pitts、Hebb、Craik）。这些工作没有“机构论文”属性，但构成了此后所有机构研究的共同底座。</p>
 <table><thead><tr><th>年份</th><th>工作</th><th>人物</th><th>意义</th></tr></thead><tbody>
 <tr><td>1843</td><td>Notes on the Analytical Engine</td><td>Ada Lovelace</td><td>提出“通用符号运算”设想，被视为程序与计算思维的先声。</td></tr>
@@ -92,7 +92,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 <tr><td>1950</td><td>Computing Machinery and Intelligence</td><td>Alan Turing</td><td>图灵测试，机器智能的操作性判据。</td></tr>
 </tbody></table>
 <hr/>
-<h2>2. 1950–1989：符号主义、专家系统与连接主义的第一次浪潮</h2>
+<h2 id="ch-4">2. 1950–1989：符号主义、专家系统与连接主义的第一次浪潮</h2>
 <p>1956 达特茅斯会议确立“人工智能”学科名称；1958 LISP 与通用问题求解器；1965 DENDRAL、1976 MYCIN 把专家知识工程化；1969《Perceptrons》揭示单层感知机局限；1980 卷积神经网络的 Neocognitron；1986 反向传播让多层网络可训练；1989 卷积网络在手写数字识别上落地。</p>
 <p>这条主线是“符号推理—知识工程—连接主义”的三段式：早期以逻辑与搜索为核心，中期以专家系统承载领域知识，后期以可学习的分布式表示重新抬头。今天的大模型仍同时继承这三条遗产：形式推理、知识注入、梯度学习。</p>
 <h3>1950–1989 代表论文</h3>
@@ -108,7 +108,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 <tr><td>1998</td><td>MIT CSAIL</td><td>Gradient-Based Learning Applied to Document Recognition</td><td>计算机视觉</td><td>人工核验</td></tr>
 </tbody></table>
 <hr/>
-<h2>3. 1990–2011：统计学习、核方法与深度网络的前夜</h2>
+<h2 id="ch-5">3. 1990–2011：统计学习、核方法与深度网络的前夜</h2>
 <p>1990 年代，统计学习取代手工规则：支持向量机（1995）、随机森林（2001）、条件随机场、LDA 主题模型（2003）成为主流；概率图模型与贝叶斯方法提供了统一语言。1998 LeNet 证明卷积网络可用于真实文档识别；2006 深度信念网络重启“深层”训练；2009 ImageNet 为数据驱动范式准备燃料；GPU 通用计算与大规模分布式系统让算力不再是瓶颈。</p>
 <p>这二十年的核心转向是“从知识到数据、从规则到目标函数”。评测集、基准与开源工具链开始形成，为 2012 年的爆发准备了方法论与基础设施。</p>
 <h3>1990–2011 代表论文</h3>
@@ -124,7 +124,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 <tr><td>—</td><td>—</td><td>The Stanford CoreNLP Natural Language Processing Toolkit</td><td>—</td><td>人工核验</td></tr>
 </tbody></table>
 <hr/>
-<h2>4. 2012–2017：深度学习革命与注意力机制的崛起</h2>
+<h2 id="ch-6">4. 2012–2017：深度学习革命与注意力机制的崛起</h2>
 <p>2012 AlexNet 在 ImageNet 上大幅领先，宣告深度卷积网络时代；2013/2015 DQN 把深度网络与强化学习结合并在 Atari 上达到人类水平；2014 Seq2Seq 与 GAN 分别重塑机器翻译与生成建模；2015 ResNet 用残差连接训练极深网络，BatchNorm 稳定训练；2016 AlphaGo 击败李世石；2017《Attention Is All You Need》提出 Transformer，成为此后一切大模型的骨架。</p>
 <p>这一阶段的共同特征是“端到端可微”：特征、表征、策略、生成目标都被纳入同一个梯度优化框架。Transformer 的出现则把序列建模从循环结构中解放出来，为规模化铺路。</p>
 <h3>2012–2017 代表论文</h3>
@@ -144,7 +144,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 <tr><td>2015</td><td>斯坦福大学 AI Lab</td><td>You Only Look Once: Unified, Real-Time Object Detection</td><td>计算机视觉</td><td>人工核验</td></tr>
 </tbody></table>
 <hr/>
-<h2>5. 2018–2023：预训练、大模型与生成式 AI</h2>
+<h2 id="ch-7">5. 2018–2023：预训练、大模型与生成式 AI</h2>
 <p>2018 BERT 确立“预训练 + 微调”范式；2019 GPT-2、2020 GPT-3 与 Scaling Laws 把“更大模型 + 更多数据”变成可预测的工程；2020 ViT 把 Transformer 引入视觉，CLIP 建立图文对比学习；2021 DALL-E、2022 Stable Diffusion 与 Imagen 让文生图进入大众视野；2022 InstructGPT/ChatGPT 用 RLHF 把语言模型变成可用助手；2023 GPT-4、Llama、SAM、AlphaFold 2 分别在通用能力、开放模型、分割与科学计算上立标。</p>
 <p>范式从“任务专用模型”转为“通用基础模型 + 提示/微调/工具”。数据、算力、对齐三者成为新的规模变量；评测也从单一指标转向综合能力与安全性。</p>
 <h3>2018–2023 代表论文</h3>
@@ -171,7 +171,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 <tr><td>2021</td><td>UC Berkeley BAIR</td><td>Decision Transformer: Reinforcement Learning via Sequence Modeling</td><td>强化学习、大语言模型</td><td>人工核验</td></tr>
 </tbody></table>
 <hr/>
-<h2>6. 2024–2027：多模态、推理、智能体与世界模型</h2>
+<h2 id="ch-8">6. 2024–2027：多模态、推理、智能体与世界模型</h2>
 <p>2024 年起，前沿竞争集中在四条线：多模态原生模型（GPT-4o、Gemini 1.5、Llama 4、Chameleon）、推理与测试时计算（o1/o3、Gemini 2.5/3、Claude 4）、智能体与计算机使用（MCP、Computer Use、SWE-agent、OpenDevin）、世界模型与具身智能（Sora、Veo、Genie、Cosmos、V-JEPA 2、GR00T、π0）。视频生成从“短片”走向“带音频的叙事”，VLA 从实验室走向通用机器人策略。</p>
 <p>2026 年的公开成果显示：模型能力增长更多来自“后训练 + 推理时搜索 + 工具使用”的组合，而非单纯参数扩张；开放模型（Llama、Gemma、OLMo、InternLM、GLM）与闭源前沿模型形成双轨；安全、可解释性与评测成为与能力并行的主线。2027 年为展望年，本报告只给出方向判断，不虚构论文。</p>
 <h3>2024–2027 代表论文</h3>
@@ -202,7 +202,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 <tr><td>2025</td><td>Google DeepMind（含 Google Brain 传承）</td><td>Gemini Robotics 1.5</td><td>视觉-语言-动作、机器人</td><td>人工核验</td></tr>
 </tbody></table>
 <hr/>
-<h2>7. 17 家机构分卷</h2>
+<h2 id="ch-9">7. 17 家机构分卷</h2>
 <h3>7.0 机构总览</h3>
 <table><thead><tr><th>机构</th><th>篇数</th><th>最早</th><th>最晚</th><th>主要领域</th></tr></thead><tbody>
 <tr><td>Google DeepMind（含 Google Brain 传承）</td><td>237</td><td>2010</td><td>2026</td><td>强化学习、大语言模型、数学、智能体</td></tr>
@@ -3712,7 +3712,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 <tr><td>2026</td><td>X-Ragent: Tool-Augmented Reinforcement Learning for Evidence-Grounded Chest X-Ray Reasoning</td><td>强化学习</td><td>—</td><td>arXiv 作者</td></tr>
 </tbody></table>
 <hr/>
-<h2>8. 19 领域交叉索引</h2>
+<h2 id="ch-10">8. 19 领域交叉索引</h2>
 <p>每个领域给出：总篇数、机构分布（前 8）、代表论文（按时间均匀抽样，最多 24 篇）。完整论文见各机构年表。</p>
 <h3>物理（93 篇）</h3>
 <p><strong>机构分布</strong>：Google DeepMind 14、Mila 13、MIT CSAIL 10、清华大学人工智能研究院 10、斯坦福大学 AI Lab 8、CMU Robotics Institute 7、Microsoft Research 6、上海人工智能实验室 6。</p>
@@ -4240,7 +4240,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 <tr><td>2026</td><td>ETH Zurich / ETH AI Center</td><td>VIGS-SLAM: Visual Inertial Gaussian Splatting SLAM</td><td>计算机视觉</td></tr>
 </tbody></table>
 <hr/>
-<h2>9. 统计与方法学</h2>
+<h2 id="ch-11">9. 统计与方法学</h2>
 <h3>9.1 机构规模</h3>
 <table><thead><tr><th>机构</th><th>篇数</th><th>最早</th><th>最晚</th><th>种子</th><th>核验</th><th>arXiv</th></tr></thead><tbody>
 <tr><td>Google DeepMind（含 Google Brain 传承）</td><td>237</td><td>2010</td><td>2026</td><td>68</td><td>38</td><td>131</td></tr>
@@ -4323,7 +4323,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 <li><strong>可复现</strong>：<code>scripts/build_dataset.py</code> 与 <code>scripts/build_report.py</code> 可重跑；数据文件在 <code>data/</code>，检索式见附录 B。</li>
 </ul>
 <hr/>
-<h2>附录 A：归属更正</h2>
+<h2 id="ch-12">附录 A：归属更正</h2>
 <p>种子目录中存在若干跨机构误配。下表列出被剔除或迁移的条目及理由（迁移条目已归入正确机构）。</p>
 <table><thead><tr><th>原机构</th><th>条目</th><th>更正理由</th></tr></thead><tbody>
 <tr><td>Stanford</td><td>Generative Adversarial Nets</td><td>GAN 由 Goodfellow 等人在蒙特利尔大学/Mila 提出，归 Mila</td></tr>
@@ -4349,7 +4349,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 <tr><td>NVIDIA</td><td>Diffusion Transformer research and scalable video generation systems</td><td>泛化占位条目，非具体论文</td></tr>
 </tbody></table>
 <hr/>
-<h2>附录 B：数据源与检索式</h2>
+<h2 id="ch-13">附录 B：数据源与检索式</h2>
 <table><thead><tr><th>数据源</th><th>端点</th><th>检索式/参数</th><th>用途</th></tr></thead><tbody>
 <tr><td>arXiv API</td><td><code>export.arxiv.org/api/query</code></td><td><code>au:&quot;作者名&quot;</code>，<code>max_results=200</code>，<code>sortBy=submittedDate</code></td><td>核心作者实采</td></tr>
 <tr><td>arXiv API</td><td>同上</td><td><code>ti:&quot;精确标题&quot;</code>，相似度 ≥0.92</td><td>里程碑年份/ID 核验</td></tr>
@@ -4359,7 +4359,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 </tbody></table>
 <blockquote>说明：OpenAlex 免费日额度（$0.10/IP/天）在调研期间被同网段共享耗尽，申请的个人 API key 需邮件激活、未及时生效；因此本报告以“种子目录 + 人工核验 + arXiv 作者检索”为主，未把 OpenAlex 作为主源。</blockquote>
 <hr/>
-<h2>附录 C：局限与展望</h2>
+<h2 id="ch-14">附录 C：局限与展望</h2>
 <ol>
 <li><strong>覆盖偏差</strong>：arXiv 作者检索偏向高产作者与近期预印本；早期经典、非 arXiv 的期刊/会议论文主要靠人工核验与种子目录，可能仍有遗漏；</li>
 <li><strong>归属偏差</strong>：联合任命、实习、访问学者、公司-高校合作论文的机构归属存在天然歧义；本报告以“发表时主要机构/第一机构”为准，并在来源列标注；</li>
@@ -4367,7 +4367,7 @@ ul,ol { margin: 3pt 0 3pt 16pt; }
 <li><strong>2026–2027</strong>：2026 年收录至 2026-11 的公开论文/技术报告；2027 年为展望年，本报告不虚构 2027 年论文，只给出方向判断；</li>
 <li><strong>后续工作</strong>：待 OpenAlex 额度恢复或 API key 激活后，可用 <code>institutions.id</code> 做全量分页，把“代表性目录”升级为“机构全量年表”；也可接入 Semantic Scholar 引用数据做影响力加权。</li>
 </ol>
-<h2>附录 D：种子目录中的跨机构条目</h2>
+<h2 id="ch-15">附录 D：种子目录中的跨机构条目</h2>
 <p>种子目录另列了 28 条跨机构条目（同一工作涉及多家机构或无法唯一归属）。这些条目已在其主要机构卷中体现，此处保留原始记录以便对照。</p>
 <table><thead><tr><th>年份</th><th>条目</th><th>原始机构标注</th><th>说明</th></tr></thead><tbody>
 <tr><td>2014</td><td>Generative Adversarial Nets</td><td>University of Montreal 等</td><td>Image Gen</td></tr>
